@@ -85,15 +85,15 @@ const milestones: Milestone[] = [
   },
   {
     id: 6,
-    labelEn: 'Freelance MERN Stack & WordPress Projects',
-    labelAr: 'مشاريع العمل الحر — MERN Stack وWordPress',
-    descEn: 'Building full-stack web apps, RESTful APIs, JWT/RBAC auth, MongoDB schemas, and Socket.io features — including booking, recruitment, and survey systems.',
-    descAr: 'بناء تطبيقات ويب كاملة وواجهات RESTful APIs وتوثيق JWT/RBAC وقواعد بيانات MongoDB وميزات Socket.io الفورية بجانب مواقع WordPress.',
+    labelEn: 'Freelance MERN Stack Projects',
+    labelAr: 'مشاريع العمل الحر — MERN Stack',
+    descEn: 'Working on frontend and backend web apps with React, Node.js, Express, MongoDB, JWT auth, and Socket.io — including booking, recruitment, and management systems.',
+    descAr: 'العمل على تطبيقات ويب في الـ Frontend والـ Backend بـ React وNode.js وExpress وMongoDB وJWT وSocket.io — مثل أنظمة الحجوزات والتوظيف والإدارة.',
     icon: '⬡',
     color: 'emerald',
     tagEn: 'Freelance',
     tagAr: 'عمل حر',
-    skills: ['Node.js & Express', 'MongoDB', 'JWT & RBAC', 'Socket.io'],
+    skills: ['React.js', 'Node.js & Express', 'MongoDB', 'JWT & Socket.io'],
   },
 ];
 

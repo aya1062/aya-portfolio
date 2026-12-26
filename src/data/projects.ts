@@ -10,22 +10,18 @@ export const projects: Project[] = [
     },
     category: {
       en: 'Hospitality & Booking Platform',
-      ar: 'منصة ضيافة وإدارة حجوزات',
+      ar: 'منصة ضيافة وحجوزات',
     },
     shortDescription: {
-      en: 'A hospitality platform designed to present accommodation options and manage room availability, pricing, and reservations.',
-      ar: 'منصة متخصصة في عرض خيارات الإقامة وإدارة الغرف والأسعار ومتابعة حالة الحجوزات.',
-    },
-    role: {
-      en: 'Full-Stack MERN Development (detailed breakdown to be added with final project assets).',
-      ar: 'تطوير Full-Stack بتقنيات MERN (سيتم إضافة التفاصيل الكاملة مع ملفات وصور المشروع).',
+      en: 'A web platform for showing accommodation options and helping manage rooms, pricing, and reservations.',
+      ar: 'منصة ويب لعرض خيارات الإقامة وتنظيم الغرف والأسعار ومتابعة الحجوزات.',
     },
     technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS'],
     isFeatured: true,
     type: 'mern',
     sourceNote: {
-      en: 'Additional screenshots, live link, and detailed case-study notes will be added soon.',
-      ar: 'سيتم إضافة الصور والروابط وتفاصيل دراسة الحالة الكاملة قريباً.',
+      en: 'My exact role, screenshots, and project links will be confirmed and added soon.',
+      ar: 'سيتم تأكيد دوري التفصيلي في المشروع وإضافة الصور والروابط قريباً.',
     },
   },
   {
@@ -40,19 +36,15 @@ export const projects: Project[] = [
       ar: 'منصة خدمات هندسية',
     },
     shortDescription: {
-      en: 'A digital platform connecting engineering services and project workflows, with dedicated experiences for different user roles and project coordination.',
-      ar: 'منصة رقمية لتنظيم الخدمات والمشاريع الهندسية، مع واجهات مخصصة لأنواع مختلفة من المستخدمين وأدوات لإدارة المشاريع والتواصل.',
-    },
-    role: {
-      en: 'Full-Stack MERN Development (detailed breakdown to be added with final project assets).',
-      ar: 'تطوير Full-Stack بتقنيات MERN (سيتم إضافة التفاصيل الكاملة مع ملفات وصور المشروع).',
+      en: 'A web platform for engineering services and project workflows, with different views for user roles and tools for project communication.',
+      ar: 'منصة ويب لتنظيم الخدمات والمشاريع الهندسية، بواجهات مختلفة لكل نوع مستخدم وأدوات لمتابعة المشاريع والتواصل.',
     },
     technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB'],
     isFeatured: true,
     type: 'mern',
     sourceNote: {
-      en: 'Additional screenshots, live link, and detailed case-study notes will be added soon.',
-      ar: 'سيتم إضافة الصور والروابط وتفاصيل دراسة الحالة الكاملة قريباً.',
+      en: 'My exact role, screenshots, and project links will be confirmed and added soon.',
+      ar: 'سيتم تأكيد دوري التفصيلي في المشروع وإضافة الصور والروابط قريباً.',
     },
   },
   {
@@ -63,37 +55,37 @@ export const projects: Project[] = [
       ar: 'نظام إدارة الاستبيانات — مؤسسة مجدي يعقوب',
     },
     category: {
-      en: 'Data Collection & Survey System',
-      ar: 'نظام جمع بيانات واستبيانات',
+      en: 'Backend Contribution • MERN Stack',
+      ar: 'مساهمة في الـ Backend • MERN Stack',
     },
     shortDescription: {
-      en: 'A survey management system built to support structured data collection, response storage, and organized survey administration.',
-      ar: 'نظام لإدارة الاستبيانات يهدف لتنظيم جمع البيانات وحفظ الردود وإدارتها بشكل منظم عبر الـ Backend.',
+      en: 'A survey management system built to collect structured data and keep submitted responses organized.',
+      ar: 'نظام لإدارة الاستبيانات يهدف لجمع البيانات بشكل منظم وحفظ الردود وتسهيل إدارتها.',
     },
     challenge: {
-      en: 'Organizing structured survey collection and submitted responses reliably inside the backend.',
-      ar: 'تنظيم عملية جمع الاستبيانات وحفظ الردود المقدّمة بشكل منظم يسهل إدارته والوصول إليه.',
+      en: 'Collecting survey data and keeping submitted responses organized and easy to manage.',
+      ar: 'تنظيم جمع الاستبيانات وحفظ الردود بطريقة مرتبة يسهل إدارتها.',
     },
     role: {
-      en: 'Contributed to backend development: built backend APIs and MongoDB operations to manage survey data and submitted responses.',
-      ar: 'المساهمة في تطوير الـ Backend: بناء واجهات APIs وعمليات MongoDB لإدارة بيانات الاستبيانات والردود.',
+      en: 'I contributed to the backend development of this project alongside the team, building APIs and MongoDB operations for survey data and responses.',
+      ar: 'ساهمت في تطوير الـ Backend ضمن هذا المشروع، عبر بناء واجهات APIs وعمليات MongoDB لبيانات الاستبيانات والردود.',
     },
     approach: {
-      en: 'Improved survey data organization and response management through focused backend API functionality and structured MongoDB operations.',
-      ar: 'تحسين تنظيم بيانات الاستبيانات وإدارة الردود من خلال عمليات Backend واضحة ومرتبة على MongoDB.',
+      en: 'I focused on backend API logic and MongoDB operations to improve how survey data and responses are saved and managed.',
+      ar: 'ركّزت على منطق الـ APIs وعمليات MongoDB لتحسين طريقة حفظ بيانات الاستبيانات والردود وإدارتها.',
     },
     features: [
       {
-        en: 'Structured survey data collection and storage',
-        ar: 'جمع وتخزين بيانات الاستبيانات بشكل منظم',
-      },
-      {
-        en: 'Backend APIs for managing surveys and submitted responses',
+        en: 'APIs to manage surveys and submitted responses',
         ar: 'واجهات APIs لإدارة الاستبيانات والردود المرسلة',
       },
       {
-        en: 'MongoDB operations focused on organized response management',
-        ar: 'عمليات MongoDB لتنظيم وإدارة الردود بكفاءة',
+        en: 'MongoDB operations for organized data storage',
+        ar: 'عمليات MongoDB لحفظ البيانات بشكل منظم',
+      },
+      {
+        en: 'Collaborative project contribution focused on backend features',
+        ar: 'مساهمة ضمن مشروع جماعي مع تركيز على ميزات الـ Backend',
       },
     ],
     technologies: ['MongoDB', 'Express.js', 'React.js', 'Node.js'],
@@ -108,24 +100,24 @@ export const projects: Project[] = [
       ar: 'نظام إدارة الحافلات (مشروع التخرج)',
     },
     category: {
-      en: 'Transportation Management System',
-      ar: 'نظام إدارة المواصلات',
+      en: 'Backend Modules • Graduation Project',
+      ar: 'وحدات الـ Backend • مشروع التخرج',
     },
     shortDescription: {
-      en: 'A transportation management system organizing routes, stations, buses, and scheduling logic with structured REST APIs.',
-      ar: 'نظام لإدارة عمليات النقل والمواصلات ينظّم المسارات والمحطات والحافلات والجداول الزمنية عبر واجهات REST APIs.',
+      en: 'A transportation management system that organizes routes, stations, buses, and schedules.',
+      ar: 'نظام لإدارة عمليات المواصلات ينظّم المسارات والمحطات والحافلات والجداول الزمنية.',
     },
     challenge: {
-      en: 'Modeling interdependent transportation entities—routes, stations, buses, and schedules—so core operations stay organized.',
-      ar: 'تنظيم العلاقات بين المسارات والمحطات والحافلات والجداول الزمنية بحيث تظل العمليات الأساسية واضحة ومترابطة.',
+      en: 'Keeping routes, stations, buses, and schedules connected and organized inside one system.',
+      ar: 'ربط وتنظيم المسارات والمحطات والحافلات والجداول الزمنية داخل نظام واحد واضح.',
     },
     role: {
-      en: 'Backend Developer: built backend modules, scheduling logic, MongoDB structures, and REST APIs for core system operations.',
-      ar: 'مطورة Backend: تطوير وحدات الـ Backend، منطق الجداول والمسارات، هياكل MongoDB، وواجهات REST APIs.',
+      en: 'My contribution focused on the backend: developing modules, scheduling logic, MongoDB structures, and REST APIs for core operations.',
+      ar: 'ركّزت مساهمتي على الـ Backend: تطوير الوحدات، ومنطق الجداول الزمنية، وهياكل MongoDB، وواجهات REST APIs.',
     },
     approach: {
-      en: 'Separated route, station, bus, and scheduling logic into structured backend modules backed by MongoDB collections and REST endpoints.',
-      ar: 'تقسيم منطق المسارات والمحطات والحافلات والجداول إلى وحدات Backend منظمة مرتبطة بهياكل MongoDB وواجهات REST APIs.',
+      en: 'I organized routes, stations, buses, and schedules into clear backend modules with MongoDB schemas and REST API endpoints.',
+      ar: 'قسّمت المسارات والمحطات والحافلات والجداول إلى وحدات Backend واضحة مرتبطة بهياكل MongoDB وواجهات REST APIs.',
     },
     features: [
       {
@@ -133,39 +125,16 @@ export const projects: Project[] = [
         ar: 'منطق إدارة المسارات والمحطات',
       },
       {
-        en: 'Bus and schedule organization modules',
-        ar: 'وحدات تنظيم الحافلات والجداول الزمنية',
+        en: 'Bus and schedule organization',
+        ar: 'تنظيم الحافلات والجداول الزمنية',
       },
       {
-        en: 'MongoDB schemas and REST APIs for core operations',
+        en: 'MongoDB structures and REST APIs for core operations',
         ar: 'هياكل MongoDB وواجهات REST APIs للعمليات الأساسية',
       },
     ],
     technologies: ['MongoDB', 'Express.js', 'React.js', 'Node.js'],
     isFeatured: false,
     type: 'mern',
-  },
-  {
-    id: 'wp-showcase-1',
-    slug: 'wordpress-business-suite',
-    title: {
-      en: 'WordPress Projects (Coming Soon)',
-      ar: 'مشاريع WordPress (قريباً)',
-    },
-    category: {
-      en: 'WordPress Development',
-      ar: 'تطوير مواقع WordPress',
-    },
-    shortDescription: {
-      en: 'Placeholder entry while real WordPress client projects, screenshots, and links are being prepared.',
-      ar: 'مساحة مخصصة لحين إضافة مشاريع WordPress الفعلية والصور والروابط الخاصة بها.',
-    },
-    technologies: ['WordPress', 'PHP', 'Gutenberg'],
-    isFeatured: false,
-    type: 'wordpress',
-    sourceNote: {
-      en: 'Real WordPress project details and screenshots will replace this placeholder shortly.',
-      ar: 'سيتم استبدال هذه البطاقة بتفاصيل وصور مشاريع WordPress الفعلية قريباً.',
-    },
   },
 ];

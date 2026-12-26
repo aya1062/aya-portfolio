@@ -63,7 +63,7 @@ export const Navbar: React.FC = () => {
           <Link
             to={`/${currentLang}`}
             className="group flex items-center outline-none py-1"
-            aria-label={currentLang === 'ar' ? 'الصفحة الرئيسية — آية ستوديو ويب' : 'Home — AYA Web Studio'}
+            aria-label={currentLang === 'ar' ? 'الصفحة الرئيسية — آية أحمد' : 'Home — Aya Ahmed'}
           >
             <BrandLogo className="group-hover:scale-105 group-hover:drop-shadow-[0_0_12px_rgba(34,211,238,0.4)] transition-all duration-300" />
           </Link>

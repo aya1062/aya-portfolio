@@ -53,8 +53,8 @@ export const Scene06Closing: React.FC<Scene06Props> = ({ isRtl, currentLang }) =
 
         <p className="text-brand-muted text-base sm:text-lg leading-relaxed max-w-xl mx-auto mb-10">
           {isRtl
-            ? 'سواء كان مشروعك يحتاج موقع ووردبريس أو تطبيق ويب مخصص، شاركني فكرتك ولنبدأ في التخطيط والتنفيذ.'
-            : "Whether you need a custom WordPress site or a tailored web application, tell me what you're planning and let's discuss how to bring it to life."}
+            ? 'لو عندك فكرة موقع أو تطبيق ويب أو فرصة عمل مناسبة، ابعتلي تفاصيلها وخلينا نتكلم.'
+            : "If you have a web app idea or an opportunity in mind, send me a message and let's talk."}
         </p>
 
         {/* CTAs */}

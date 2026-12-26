@@ -16,8 +16,8 @@ export const AboutPage: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'instant' });
 
     const title = isRtl
-      ? 'آية — من الأرقام إلى الكود | تطوير مواقع الويب'
-      : 'Aya — From Numbers to Code | Web Developer';
+      ? 'آية أحمد — رحلتي من الأرقام إلى البرمجة'
+      : 'Aya Ahmed — From Numbers to Code';
     document.title = title;
 
     // Meta description
@@ -30,8 +30,8 @@ export const AboutPage: React.FC = () => {
     metaDesc.setAttribute(
       'content',
       isRtl
-        ? 'اكتشف رحلة آية من المحاسبة إلى تطوير الويب — قصة جمعت بين التفكير المنطقي والإبداع التقني لبناء تجارب رقمية مميزة.'
-        : "Discover Aya's journey from accounting into web development — a story of analytical thinking meeting creative engineering."
+        ? 'قصتي من دراسة إدارة الأعمال والعمل في المحاسبة إلى تطوير Frontend وBackend وتطبيقات MERN Stack.'
+        : 'My path from studying Business Administration and working in accounting to frontend, backend, and MERN Stack development.'
     );
 
     // HTML dir + lang

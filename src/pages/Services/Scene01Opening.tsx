@@ -102,7 +102,7 @@ export const Scene01Opening: React.FC<Scene01Props> = ({ isRtl }) => {
         <div className={cn('text-center max-w-3xl mx-auto mb-16', isRtl ? 'space-y-4' : 'space-y-4')}>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-cyan/30 bg-brand-surface/70 font-mono text-xs text-brand-cyan mb-2">
             <span className="w-1.5 h-1.5 rounded-full bg-brand-cyan animate-pulse" />
-            <span>{isRtl ? 'طريقتان للتطوير — هدف عملي واحد' : 'TWO APPROACHES — ONE PRACTICAL GOAL'}</span>
+            <span>{isRtl ? 'المجالات التي أعمل عليها' : 'WHAT I WORK ON'}</span>
           </div>
 
           <h1
@@ -111,18 +111,18 @@ export const Scene01Opening: React.FC<Scene01Props> = ({ isRtl }) => {
           >
             {isRtl ? (
               <>
-                طريقتان للبناء،
+                تطوير الويب من الجهتين،
                 <br />
                 <span className="bg-gradient-to-r from-brand-cyan via-brand-blue to-brand-emerald bg-clip-text text-transparent">
-                  وهدف واحد: أن تتحول الأفكار إلى حلول حقيقية.
+                  Frontend وBackend وتطبيقات كاملة.
                 </span>
               </>
             ) : (
               <>
-                Two ways to build.
+                Two paths to build.
                 <br />
                 <span className="bg-gradient-to-r from-brand-cyan via-brand-blue to-brand-emerald bg-clip-text text-transparent">
-                  One goal: make ideas work.
+                  One goal: clear, working websites.
                 </span>
               </>
             )}
@@ -130,8 +130,8 @@ export const Scene01Opening: React.FC<Scene01Props> = ({ isRtl }) => {
 
           <p className="text-brand-muted text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
             {isRtl
-              ? 'سواء كنت بحاجة لموقع ووردبريس سهل الإدارة وسريع الإطلاق، أو تطبيق ويب مخصص بالكامل، أساعدك في اختيار وبناء الحل المناسب لاحتياجاتك الواقعية.'
-              : 'Whether you need a flexible, content-ready WordPress website or a bespoke full-stack application, I help you build the right tool for your specific goals.'}
+              ? 'أركز بشكل أساسي على تطوير تطبيقات MERN Stack من الواجهة الأمامية إلى الـ Backend، كما أعمل على مواقع WordPress التي سأضيف أمثلتها لاحقاً.'
+              : 'My main focus is MERN Stack development across both frontend and backend. I also work with WordPress websites, and I will add my WordPress project examples later.'}
           </p>
         </div>
 
@@ -153,30 +153,29 @@ export const Scene01Opening: React.FC<Scene01Props> = ({ isRtl }) => {
             <div>
               <div className="flex items-center justify-between mb-6">
                 <span className="font-mono text-xs px-3 py-1 rounded-full border border-brand-emerald/40 bg-brand-emerald/10 text-brand-emerald font-semibold">
-                  WORLD 01
+                  {isRtl ? 'مسار 01' : 'PATH 01'}
                 </span>
                 <span className="font-mono text-xs text-brand-muted/70">
-                  CMS & Business Platforms
+                  {isRtl ? 'مشاريعها ستُضاف لاحقاً' : 'Examples coming later'}
                 </span>
               </div>
 
               <h2 className="text-2xl sm:text-3xl font-extrabold text-brand-text mb-3 group-hover:text-brand-emerald transition-colors">
-                {isRtl ? 'عالم ووردبريس وحلول الأعمال' : 'WordPress Development'}
+                {isRtl ? 'مواقع WordPress' : 'WordPress Websites'}
               </h2>
 
               <p className="text-brand-muted text-sm sm:text-base leading-relaxed mb-6">
                 {isRtl
-                  ? 'مواقع سريعة، مخصصة، وسهلة الإدارة بالكامل، مصممة للشركات، المتاجر الإلكترونية، الفنادق، والعقارات.'
-                  : 'Tailored, high-performance websites with intuitive content administration for businesses, e-commerce, hospitality, and real estate.'}
+                  ? 'مواقع سهلة الإدارة للشركات أو المحتوى أو المتاجر. سأضيف أمثلة ومشاريع WordPress الفعلية الخاصة بي في مرحلة لاحقة.'
+                  : 'Easy-to-manage websites for content, business pages, or online stores. I will add my real WordPress project examples later.'}
               </p>
 
               {/* Focus tags */}
               <div className="flex flex-wrap gap-2 mb-8">
                 {[
-                  isRtl ? 'مواقع الشركات' : 'Business Sites',
-                  isRtl ? 'متاجر إلكترونية' : 'E-Commerce',
-                  isRtl ? 'ضيافة وفنادق' : 'Hospitality',
-                  isRtl ? 'عقارات' : 'Real Estate',
+                  isRtl ? 'مواقع شركات' : 'Business Sites',
+                  isRtl ? 'متاجر إلكترونية' : 'Online Stores',
+                  isRtl ? 'تحديث وصيانة' : 'Updates & Fixes',
                 ].map((tag, i) => (
                   <span
                     key={i}
@@ -189,8 +188,8 @@ export const Scene01Opening: React.FC<Scene01Props> = ({ isRtl }) => {
             </div>
 
             <div className="flex items-center gap-2 text-sm font-bold text-brand-emerald group-hover:translate-x-1 transition-transform">
-              <span>{isRtl ? 'استكشف عالم ووردبريس' : 'Explore WordPress World'}</span>
-              <span>&rarr;</span>
+              <span>{isRtl ? 'عرض التفاصيل' : 'See WordPress Details'}</span>
+              <span>{isRtl ? '←' : '→'}</span>
             </div>
           </div>
 
@@ -209,30 +208,30 @@ export const Scene01Opening: React.FC<Scene01Props> = ({ isRtl }) => {
             <div>
               <div className="flex items-center justify-between mb-6">
                 <span className="font-mono text-xs px-3 py-1 rounded-full border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan font-semibold">
-                  WORLD 02
+                  {isRtl ? 'مسار 02 — التركيز الأساسي' : 'PATH 02 — MAIN FOCUS'}
                 </span>
                 <span className="font-mono text-xs text-brand-muted/70">
-                  Full-Stack Applications
+                  Frontend & Backend
                 </span>
               </div>
 
               <h2 className="text-2xl sm:text-3xl font-extrabold text-brand-text mb-3 group-hover:text-brand-cyan transition-colors">
-                {isRtl ? 'تطوير تطبيقات الويب المخصصة (MERN)' : 'MERN & Custom Development'}
+                {isRtl ? 'تطوير MERN Stack (Frontend & Backend)' : 'MERN Stack Development'}
               </h2>
 
               <p className="text-brand-muted text-sm sm:text-base leading-relaxed mb-6">
                 {isRtl
-                  ? 'بناء تطبيقات ويب تفاعلية من الصفر، لوحات تحكم متقدمة، أنظمة حجز وإدارة، وواجهات برمجية قوية.'
-                  : 'Engineered from scratch: reactive interfaces, sophisticated admin dashboards, booking engines, and scalable RESTful backends.'}
+                  ? 'أبني واجهات React وNext.js، وأنظمة Backend وRESTful APIs باستخدام Node.js وExpress وMongoDB، مع التوثيق بـ JWT وميزات Socket.io.'
+                  : 'I build React and Next.js interfaces, Node.js and Express APIs, MongoDB schemas, JWT auth and roles, and real-time features with Socket.io.'}
               </p>
 
               {/* Focus tags */}
               <div className="flex flex-wrap gap-2 mb-8">
                 {[
-                  isRtl ? 'تطبيقات الويب' : 'Web Applications',
-                  isRtl ? 'لوحات التحكم' : 'Admin Dashboards',
-                  isRtl ? 'أنظمة الحجز' : 'Booking Systems',
-                  isRtl ? 'واجهات برمجية' : 'APIs & Backends',
+                  isRtl ? 'واجهات Frontend' : 'Frontend UIs',
+                  isRtl ? 'RESTful APIs' : 'RESTful APIs',
+                  isRtl ? 'أنظمة حجوزات وإدارة' : 'Booking & Systems',
+                  isRtl ? 'JWT وSocket.io' : 'JWT & Socket.io',
                 ].map((tag, i) => (
                   <span
                     key={i}
@@ -245,8 +244,8 @@ export const Scene01Opening: React.FC<Scene01Props> = ({ isRtl }) => {
             </div>
 
             <div className="flex items-center gap-2 text-sm font-bold text-brand-cyan group-hover:translate-x-1 transition-transform">
-              <span>{isRtl ? 'استكشف عالم التطوير المخصص' : 'Explore Custom Development'}</span>
-              <span>&rarr;</span>
+              <span>{isRtl ? 'عرض التفاصيل' : 'See MERN Details'}</span>
+              <span>{isRtl ? '←' : '→'}</span>
             </div>
           </div>
 

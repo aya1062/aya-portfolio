@@ -14,8 +14,8 @@ interface BrowserFrameProps {
 export const BrowserFrame: React.FC<BrowserFrameProps> = ({
   children,
   className,
-  url = 'https://aya.studio/experience',
-  title = 'Aya Creative Studio',
+  url = 'preview://web-app',
+  title = 'Aya Ahmed — Portfolio',
   badge,
   showAuroraHalo = true,
 }) => {

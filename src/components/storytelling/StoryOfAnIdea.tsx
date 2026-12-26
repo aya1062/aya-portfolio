@@ -471,7 +471,7 @@ export const StoryOfAnIdea: React.FC = () => {
                 </div>
                 <div className="rounded-lg border border-brand-border/80 bg-brand-surface/70 p-2.5 space-y-1">
                   <div className="font-semibold text-brand-emerald text-[11px]">02 Usability</div>
-                  <div className="text-[10px] text-brand-muted leading-snug">Frictionless client journeys</div>
+                  <div className="text-[10px] text-brand-muted leading-snug">Simple, clear user flows</div>
                 </div>
                 <div className="rounded-lg border border-brand-border/80 bg-brand-surface/70 p-2.5 space-y-1">
                   <div className="font-semibold text-brand-blue text-[11px]">03 Evolution</div>

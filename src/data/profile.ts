@@ -41,12 +41,12 @@ export const profile = {
     ar: 'آية أحمد',
   },
   title: {
-    en: 'Junior MERN Stack Developer',
+    en: 'MERN Stack Developer',
     ar: 'مطورة MERN Stack',
   },
   subtitle: {
-    en: 'Full-Stack & Backend-Focused • WordPress Developer',
-    ar: 'تطوير الويب المتكامل والـ Backend • مواقع WordPress',
+    en: 'Frontend & Backend Development',
+    ar: 'تطوير الواجهات الأمامية والـ Backend',
   },
   location: {
     en: 'Luxor, Egypt',
@@ -56,8 +56,8 @@ export const profile = {
   phone: '01118050231',
   phoneHref: '+201118050231',
   summary: {
-    en: 'Junior MERN Stack Developer with hands-on experience building full-stack applications and backend systems through freelance projects. Focused on RESTful APIs, JWT authentication, role-based authorization, MongoDB database design, and real-time features with Socket.io.',
-    ar: 'مطورة MERN Stack بخبرة عملية في بناء تطبيقات الويب المتكاملة وأنظمة الـ Backend عبر مشاريع العمل الحر. أركّز على تصميم واجهات RESTful APIs، التوثيق باستخدام JWT والصلاحيات (RBAC)، تصميم قواعد بيانات MongoDB، والميزات الفورية باستخدام Socket.io.',
+    en: 'I am a Junior MERN Stack Developer with hands-on experience in both frontend and backend development. I build full-stack web apps with React, Node.js, Express, and MongoDB, including RESTful APIs, JWT login and roles, and real-time chat with Socket.io.',
+    ar: 'أنا مطورة MERN Stack عندي خبرة عملية في تطوير الـ Frontend والـ Backend. أبني تطبيقات ويب كاملة باستخدام React وNode.js وExpress وMongoDB، بما يشمل واجهات RESTful APIs ونظام الدخول والصلاحيات بـ JWT والتواصل الفوري بـ Socket.io.',
   },
   languages: [
     { name: { en: 'Arabic', ar: 'العربية' }, level: { en: 'Native', ar: 'اللغة الأم' } },
@@ -82,7 +82,7 @@ export const profile = {
     },
     {
       id: 'frontend',
-      label: { en: 'Frontend & Web', ar: 'الواجهات الأمامية والويب' },
+      label: { en: 'Frontend Development', ar: 'تطوير الواجهات الأمامية (Frontend)' },
       items: [
         'React.js',
         'Next.js',
@@ -91,7 +91,6 @@ export const profile = {
         'JavaScript (ES6)',
         'HTML5',
         'CSS3',
-        'WordPress',
       ],
     },
     {

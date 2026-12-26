@@ -15,8 +15,8 @@ export const ServicesPage: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'instant' });
 
     const title = isRtl
-      ? 'آية — خدمات تطوير الويب: ووردبريس وتطبيقات MERN'
-      : 'Aya — Web Services: WordPress & Custom MERN Development';
+      ? 'آية أحمد — تطوير Frontend وBackend وMERN Stack'
+      : 'Aya Ahmed — Frontend, Backend & MERN Stack Services';
     document.title = title;
 
     let metaDesc = document.querySelector<HTMLMetaElement>('meta[name="description"]');
@@ -28,8 +28,8 @@ export const ServicesPage: React.FC = () => {
     metaDesc.setAttribute(
       'content',
       isRtl
-        ? 'طريقتان للبناء، وهدف واحد: تحويل الأفكار إلى حلول حقيقية عبر مواقع ووردبريس الاحترافية وتطبيقات MERN المخصصة.'
-        : 'Two ways to build. One goal: make ideas work through tailored WordPress platforms and custom MERN web applications.'
+        ? 'أعمل على تطوير واجهات Frontend وتطبيقات MERN Stack وأنظمة Backend وواجهات RESTful APIs، بالإضافة إلى مواقع WordPress.'
+        : 'What I work on: Frontend interfaces, Backend RESTful APIs, MERN Stack web applications, and WordPress websites.'
     );
 
     document.documentElement.setAttribute('dir', isRtl ? 'rtl' : 'ltr');

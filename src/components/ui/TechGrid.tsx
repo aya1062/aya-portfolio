@@ -43,10 +43,10 @@ export const TechGrid: React.FC<TechGridProps> = ({
             + SYS.ONLINE
           </div>
           <div className="absolute bottom-12 left-12 text-[10px] font-mono text-brand-blue/20">
-            + MERN // WP
+            + MERN // STACK
           </div>
           <div className="absolute bottom-12 right-12 text-[10px] font-mono text-brand-cyan/20">
-            + AYA.STUDIO
+            + AYA.AHMED
           </div>
         </>
       )}

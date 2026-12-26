@@ -117,22 +117,22 @@ export const Scene03MernWorld: React.FC<Scene03Props> = ({ isRtl }) => {
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-text leading-tight">
             {isRtl ? (
               <>
-                تطبيقات ويب مخصصة (MERN)…
+                تطوير MERN Stack…
                 <br />
-                <span className="text-brand-cyan">مصممة لخدمة مسار عملك بدقة.</span>
+                <span className="text-brand-cyan">Frontend وBackend يعملان معاً.</span>
               </>
             ) : (
               <>
-                Custom Web Applications (MERN).
+                MERN Stack Development.
                 <br />
-                <span className="text-brand-cyan">Tailored to your specific workflows.</span>
+                <span className="text-brand-cyan">Frontend and backend working together.</span>
               </>
             )}
           </h2>
           <p className="text-brand-muted text-base mt-3 leading-relaxed">
             {isRtl
-              ? 'عندما تتطلب فكرتك وظائف تفاعلية أو قواعد بيانات مخصصة تتجاوز إمكانيات المنصات الجاهزة، أطور تطبيقات متكاملة باستخدام React وNode.js وMongoDB تلبي متطلباتك بوضوح وبدون تعقيد زائد.'
-              : 'When your project requires custom functionality and database structures beyond standard platforms, I build tailored full-stack solutions using React, Node.js, Express, and MongoDB.'}
+              ? 'أشتغل على الواجهات الأمامية بـ React وNext.js وTypeScript وRedux Toolkit، وعلى الـ Backend بـ Node.js وExpress وMongoDB وJWT وSocket.io.'
+              : 'I work on frontend screens with React, Next.js, TypeScript, and Redux Toolkit, and on backend APIs with Node.js, Express, MongoDB, JWT, and Socket.io.'}
           </p>
         </div>
 

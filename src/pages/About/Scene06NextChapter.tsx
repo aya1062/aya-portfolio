@@ -180,8 +180,8 @@ export const Scene06NextChapter: React.FC<Scene06Props> = ({ isRtl }) => {
           style={{ direction: isRtl ? 'rtl' : 'ltr' }}
         >
           {isRtl
-            ? 'ومن أجمل فصولها، المشاريع اللي شاركت في تحويل أفكارها لواقع رقمي متقن ومؤثر.'
-            : "And some of my favorite chapters are the projects I've helped bring to life through clean code and thoughtful design."}
+            ? 'تقدر تشوف المشاريع اللي اشتغلت عليها لحد دلوقتي، أو تبعتلي لو عندك فرصة أو فكرة حابب نتكلم فيها.'
+            : "You can check out the projects I've worked on so far, or send me a message if you want to talk."}
         </p>
 
         {/* Refined CTA container with subtle Aurora transition aura */}

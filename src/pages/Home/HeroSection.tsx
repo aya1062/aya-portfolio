@@ -141,7 +141,7 @@ export const HeroSection: React.FC = () => {
                 </h1>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-brand-emerald/40 bg-brand-surface/80 px-3 py-1 text-xs font-mono text-brand-emerald backdrop-blur-sm shadow-sm">
                   <span className="h-1.5 w-1.5 rounded-full bg-brand-emerald animate-pulse" />
-                  MERN & WordPress
+                  {isRtl ? 'Frontend & Backend' : 'Frontend & Backend'}
                 </span>
               </div>
 
@@ -160,16 +160,16 @@ export const HeroSection: React.FC = () => {
             {/* Specialized Capabilities Badges */}
             <div className="hero-stagger-item flex flex-wrap items-center gap-2 pt-1">
               <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
+                React & Next.js
+              </span>
+              <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
+                TypeScript & Redux
+              </span>
+              <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
                 Node.js & Express
               </span>
               <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
-                React & TypeScript
-              </span>
-              <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
                 MongoDB & Socket.io
-              </span>
-              <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
-                {isRtl ? 'WordPress' : 'WordPress'}
               </span>
             </div>
 

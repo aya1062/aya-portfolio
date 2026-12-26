@@ -31,8 +31,8 @@ export const Footer: React.FC = () => {
             </Link>
             <p className="max-w-md text-sm text-brand-muted leading-relaxed">
               {isRtl
-                ? `${profile.fullName.ar} — مطورة MERN Stack وWordPress. أبني تطبيقات ويب متكاملة، وواجهات RESTful APIs، ومواقع عملية.`
-                : `${profile.fullName.en} — Junior MERN Stack & WordPress Developer building full-stack web apps, RESTful APIs, and practical websites.`}
+                ? `${profile.fullName.ar} — مطورة MERN Stack تعمل على تطوير الـ Frontend والـ Backend وتطبيقات الويب الكاملة.`
+                : `${profile.fullName.en} — MERN Stack Developer working on frontend interfaces, backend APIs, and full-stack web apps.`}
             </p>
             <div className="inline-flex items-center gap-2 rounded-full border border-brand-emerald/30 bg-brand-emerald/10 px-3 py-1 text-xs text-brand-emerald font-mono">
               <span className="h-2 w-2 rounded-full bg-brand-emerald animate-pulse" />
@@ -121,7 +121,7 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-3">
             <span>{profile.location[currentLang]}</span>
             <span className="text-brand-border">|</span>
-            <span>MERN Stack & WordPress</span>
+            <span>MERN Stack Developer</span>
           </div>
         </div>
       </Container>

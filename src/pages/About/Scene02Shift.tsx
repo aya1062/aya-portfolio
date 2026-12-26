@@ -52,8 +52,8 @@ const steps: TransformStep[] = [
     codeKeyword: 'if',
     codeIdentifier: '(!isBalanced)',
     codeValue: 'throw new AuditError();',
-    explanationEn: 'Financial controls become robust validation logic',
-    explanationAr: 'قواعد التدقيق تصبح منطق تحقق قوي ومحكم',
+    explanationEn: 'Checking rules become clear validation logic',
+    explanationAr: 'قواعد التدقيق تتحول إلى منطق تحقق واضح',
   },
   {
     id: 4,

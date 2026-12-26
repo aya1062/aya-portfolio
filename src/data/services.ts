@@ -2,55 +2,55 @@ import type { Service } from '../types';
 
 export const services: Service[] = [
   {
-    id: 'wordpress-websites',
+    id: 'frontend-development',
     title: {
-      en: 'WordPress Websites',
-      ar: 'مواقع ووردبريس',
+      en: 'Frontend Development',
+      ar: 'تطوير الواجهات الأمامية (Frontend)',
     },
     shortDescription: {
-      en: 'Professional, flexible websites that help businesses establish a strong online presence and manage their content with ease.',
-      ar: 'مواقع احترافية بتصميم يناسب هوية مشروعك، وسهلة الإدارة والتحديث، علشان يكون ليك حضور رقمي قوي من غير تعقيد.',
+      en: 'I build responsive, clear user interfaces with React, Next.js, TypeScript, and modern CSS that work well on desktop and mobile.',
+      ar: 'أبني واجهات مستخدم واضحة ومتجاوبة مع الشاشات المختلفة باستخدام React وNext.js وTypeScript وCSS الحديثة.',
     },
-    technologies: ['WordPress', 'Gutenberg', 'ACF Pro', 'Custom PHP Themes', 'SEO Engine'],
-    type: 'wordpress',
-  },
-  {
-    id: 'ecommerce',
-    title: {
-      en: 'E-commerce',
-      ar: 'المتاجر الإلكترونية',
-    },
-    shortDescription: {
-      en: 'Online stores designed to make shopping intuitive, product management easier, and the buying journey smoother.',
-      ar: 'متاجر إلكترونية بتسهّل على عملائك الوصول للمنتجات وإتمام الطلب، وبتساعدك تدير متجرك بطريقة منظمة ومرنة.',
-    },
-    technologies: ['WooCommerce', 'Payment Gateways', 'Inventory Sync', 'Performance Optimization'],
-    type: 'ecommerce',
-  },
-  {
-    id: 'custom-web-apps',
-    title: {
-      en: 'Custom Web Applications',
-      ar: 'تطبيقات الويب المخصصة',
-    },
-    shortDescription: {
-      en: 'Tailored web applications built around your business processes, from interactive platforms to complete management systems.',
-      ar: 'لو مشروعك محتاج أكتر من موقع تقليدي، أقدر أساعدك في بناء نظام أو منصة مخصصة لطبيعة شغلك، بالوظائف اللي تخدم احتياجاتك فعلًا.',
-    },
-    technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'REST APIs'],
+    technologies: ['React.js', 'Next.js', 'Redux Toolkit', 'TypeScript', 'JavaScript (ES6)', 'HTML5', 'CSS3'],
     type: 'custom',
   },
   {
-    id: 'website-maintenance',
+    id: 'backend-development',
     title: {
-      en: 'Website Maintenance',
-      ar: 'تطوير وصيانة المواقع',
+      en: 'Backend & API Development',
+      ar: 'تطوير الـ Backend وواجهات APIs',
     },
     shortDescription: {
-      en: 'Improving existing websites through performance optimization, feature enhancements, troubleshooting, and technical support.',
-      ar: 'موقعك موجود بالفعل لكنه محتاج تحسين؟ أساعدك في حل المشكلات التقنية، وتطوير الوظائف، وتحسين الأداء وتجربة الاستخدام.',
+      en: 'I develop RESTful APIs with Node.js and Express, including JWT authentication, user roles, MongoDB schemas, and real-time features with Socket.io.',
+      ar: 'أطوّر واجهات RESTful APIs باستخدام Node.js وExpress، مع نظام الدخول والصلاحيات بـ JWT وتصميم قواعد بيانات MongoDB وميزات Socket.io.',
     },
-    technologies: ['Speed Optimization', 'Security Audits', 'Bug Fixing', 'Feature Additions'],
-    type: 'maintenance',
+    technologies: ['Node.js', 'Express.js', 'RESTful APIs', 'JWT', 'Socket.io', 'MongoDB'],
+    type: 'custom',
+  },
+  {
+    id: 'mern-fullstack',
+    title: {
+      en: 'MERN Full-Stack Applications',
+      ar: 'تطبيقات ويب كاملة (MERN Stack)',
+    },
+    shortDescription: {
+      en: 'I connect frontend screens, backend logic, and database storage to build practical web apps such as booking, recruitment, and management systems.',
+      ar: 'أربط بين الواجهة الأمامية ومنطق الخادم وقاعدة البيانات لبناء تطبيقات ويب عملية مثل أنظمة الحجوزات والتوظيف والإدارة.',
+    },
+    technologies: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Redux Toolkit', 'Postman'],
+    type: 'custom',
+  },
+  {
+    id: 'wordpress-websites',
+    title: {
+      en: 'WordPress Websites',
+      ar: 'مواقع WordPress',
+    },
+    shortDescription: {
+      en: 'I also build and maintain WordPress sites. My WordPress project examples will be added here later.',
+      ar: 'أعمل أيضاً على تطوير وصيانة مواقع WordPress، وسأضيف نماذج مشاريعي فيها لاحقاً.',
+    },
+    technologies: ['WordPress'],
+    type: 'wordpress',
   },
 ];

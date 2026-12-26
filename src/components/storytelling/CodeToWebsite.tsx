@@ -367,12 +367,12 @@ export const CodeToWebsite: React.FC = () => {
                     {isRtl ? 'نقطة الانطلاق والتصور' : 'THE ORIGIN SPARK'}
                   </span>
                   <h4 className="text-xl sm:text-2xl font-bold tracking-tight text-brand-text">
-                    {isRtl ? 'كل مشروع عظيم بيبدأ بفكرة' : 'Every great project begins with a spark.'}
+                    {isRtl ? 'كل مشروع بيبدأ بفكرة واضحة' : 'Every project starts with a clear idea.'}
                   </h4>
                   <p className="text-xs sm:text-sm text-brand-muted leading-relaxed">
                     {isRtl
-                      ? 'رؤية مجردة وفهم عميق لاحتياجات الناس قبل كتابة سطر كود واحد.'
-                      : 'An unformed vision that transforms into rigorous logic, architecture, and living user interfaces.'}
+                      ? 'فهم بسيط وواضح لاحتياجات المشروع قبل كتابة أول سطر كود.'
+                      : 'A clear idea of what the app needs to do, turned step by step into code, APIs, and a working interface.'}
                   </p>
                 </div>
 

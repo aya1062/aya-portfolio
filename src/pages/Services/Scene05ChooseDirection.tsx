@@ -74,12 +74,12 @@ export const Scene05ChooseDirection: React.FC<Scene05Props> = ({ isRtl, currentL
 
               <p className="text-brand-muted text-sm sm:text-base leading-relaxed mb-6">
                 {isRtl
-                  ? 'استكشف مواقع الشركات، المتاجر الإلكترونية، وحلول المحتوى المخصصة التي تجمع بين سرعة الأداء وسهولة الإدارة المستقلة.'
-                  : 'Explore tailored business sites, WooCommerce setups, and content engines built for speed and complete operational autonomy.'}
+                  ? 'سأضيف مشاريع WordPress الخاصة بي هنا لاحقاً مع صور وتفاصيل كل مشروع.'
+                  : 'I will add my WordPress projects here later with real screenshots and details.'}
               </p>
 
               <div className="flex flex-wrap gap-2 mb-8">
-                {['Custom Gutenberg', 'WooCommerce', 'High PageSpeed', 'Client Autonomy'].map((tag, i) => (
+                {['WordPress', isRtl ? 'ستُضاف لاحقاً' : 'Coming Later'].map((tag, i) => (
                   <span key={i} className="text-xs font-mono px-2.5 py-1 rounded bg-brand-surface border border-brand-border/40 text-brand-text/90">
                     {tag}
                   </span>
@@ -95,7 +95,7 @@ export const Scene05ChooseDirection: React.FC<Scene05Props> = ({ isRtl, currentL
                 icon={<ArrowUpRight className={cn('h-5 w-5', isRtl && 'rotate-[-90deg]')} />}
                 iconPosition={isRtl ? 'left' : 'right'}
               >
-                {isRtl ? 'استكشف مشاريع ووردبريس' : 'Explore WordPress Projects'}
+                {isRtl ? 'عرض قسم WordPress' : 'Go to WordPress Section'}
               </Button>
             </Link>
           </div>
@@ -117,19 +117,19 @@ export const Scene05ChooseDirection: React.FC<Scene05Props> = ({ isRtl, currentL
                     {isRtl ? 'المسار الثاني' : 'PATH 02'}
                   </span>
                   <h3 className="text-2xl font-bold text-brand-text">
-                    {isRtl ? 'مشاريع التطوير المخصص (MERN)' : 'Custom Web Projects'}
+                    {isRtl ? 'مشاريع MERN Stack' : 'MERN Stack Projects'}
                   </h3>
                 </div>
               </div>
 
               <p className="text-brand-muted text-sm sm:text-base leading-relaxed mb-6">
                 {isRtl
-                  ? 'اكتشف دراسات حالة حقيقية (مثل لامار بارك وهيكسا) التي بنيت فيها أنظمة حجز معقدة، بوابات خدمات، وقواعد بيانات ديناميكية.'
-                  : 'Review authentic case studies like Lamar Park and HIXA featuring tailored booking flows, multi-role portals, and reactive UI architectures.'}
+                  ? 'تصفح المشاريع الموجودة حالياً في معرض أعمالي، بما فيها مشاريع الواجهة الأمامية والـ Backend وMERN Stack.'
+                  : 'Browse the projects currently in my portfolio across frontend, backend, and MERN Stack development.'}
               </p>
 
               <div className="flex flex-wrap gap-2 mb-8">
-                {['React / TypeScript', 'Node.js & Express', 'MongoDB Schemas', 'Role-Based Access'].map((tag, i) => (
+                {['React.js', 'Node.js & Express', 'MongoDB', 'Socket.io & JWT'].map((tag, i) => (
                   <span key={i} className="text-xs font-mono px-2.5 py-1 rounded bg-brand-surface border border-brand-border/40 text-brand-text/90">
                     {tag}
                   </span>
@@ -146,7 +146,7 @@ export const Scene05ChooseDirection: React.FC<Scene05Props> = ({ isRtl, currentL
                 icon={<ArrowUpRight className={cn('h-5 w-5', isRtl && 'rotate-[-90deg]')} />}
                 iconPosition={isRtl ? 'left' : 'right'}
               >
-                {isRtl ? 'استكشف مشاريع MERN المخصصة' : 'Explore Custom Development'}
+                {isRtl ? 'تصفح مشاريع MERN' : 'Explore MERN Projects'}
               </Button>
             </Link>
           </div>

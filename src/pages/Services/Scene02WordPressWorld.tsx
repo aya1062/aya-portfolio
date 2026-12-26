@@ -122,22 +122,22 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-text leading-tight">
             {isRtl ? (
               <>
-                مواقع ووردبريس مخصصة…
+                مواقع WordPress
                 <br />
-                <span className="text-brand-emerald">سريعة وسهلة الإدارة بالكامل.</span>
+                <span className="text-brand-emerald">مرنة وسهلة الإدارة.</span>
               </>
             ) : (
               <>
-                Custom WordPress Solutions.
+                WordPress Websites.
                 <br />
-                <span className="text-brand-emerald">Built for speed and easy management.</span>
+                <span className="text-brand-emerald">Simple and easy to manage.</span>
               </>
             )}
           </h2>
           <p className="text-brand-muted text-base mt-3 leading-relaxed">
             {isRtl
-              ? 'أبني مواقع ووردبريس خفيفة وسريعة باستخدام كتل جوتنبرج مخصصة وهيكل كود نظيف، مما يتيح لك إدارة محتواك بنفسك بكل سهولة واستقلالية وبدون بطء.'
-              : 'I build lightweight, clean WordPress websites using custom Gutenberg blocks and structured themes, allowing you to manage your content with complete independence.'}
+              ? 'أعمل على إنشاء وتحديث مواقع WordPress بحيث تكون واضحة وسهلة الإدارة. الرسومات بالأسفل هي تخطيطات توضيحية فقط — وسأضيف مشاريع WordPress الفعلية الخاصة بي لاحقاً.'
+              : 'I work on building and updating WordPress sites that are clear and easy to manage. The visuals below are illustrative layouts only — I will add my real WordPress projects later.'}
           </p>
         </div>
 

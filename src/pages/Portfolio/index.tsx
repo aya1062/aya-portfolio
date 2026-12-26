@@ -15,8 +15,8 @@ export const PortfolioPage: React.FC = () => {
 
   const filterTabs = [
     { id: 'all', labelEn: 'All Projects', labelAr: 'كل المشاريع' },
-    { id: 'wordpress', labelEn: 'WordPress Websites', labelAr: 'مواقع ووردبريس' },
-    { id: 'mern', labelEn: 'MERN Applications', labelAr: 'تطبيقات MERN' },
+    { id: 'mern', labelEn: 'MERN & Web Apps', labelAr: 'تطبيقات MERN والويب' },
+    { id: 'wordpress', labelEn: 'WordPress', labelAr: 'WordPress' },
   ];
 
   const handleFilter = (type: string) => {
@@ -37,17 +37,17 @@ export const PortfolioPage: React.FC = () => {
       <Container size="xl">
         <div className="space-y-4 mb-8 max-w-2xl">
           <Badge variant="cyan" dot>
-            {isRtl ? 'المشاريع والأعمال' : 'PROJECTS & WORK'}
+            {isRtl ? 'المشاريع' : 'MY PROJECTS'}
           </Badge>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-brand-text">
             {isRtl
-              ? 'مشاريع قمت بتطويرها. حلول عملية مبنية للاستخدام الفعلي.'
-              : 'Selected Projects. Built for real use.'}
+              ? 'مشاريع اشتغلت عليها في الـ Frontend والـ Backend.'
+              : 'Projects I have worked on.'}
           </h1>
           <p className="text-brand-muted">
             {isRtl
-              ? 'مجموعة من مواقع ووردبريس وتطبيقات الويب التي طوّرتها، مع التركيز على الكود النظيف، التصميم المتجاوب، والأداء العملي المباشر.'
-              : "A collection of web applications and WordPress websites I've built, focusing on clean code, responsive design, and practical functionality."}
+              ? 'مجموعة من تطبيقات الويب والمشاريع التي ساهمت فيها أو بنيتها باستخدام MERN Stack، مع توضيح دوري في كل مشروع حسب المعلومات المتاحة.'
+              : 'A selection of web apps and MERN Stack projects I built or contributed to, showing my role and the tools used in each one.'}
           </p>
         </div>
 
@@ -72,53 +72,71 @@ export const PortfolioPage: React.FC = () => {
           })}
         </div>
 
-        {/* Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {filteredProjects.map((project) => (
-            <div
-              key={project.id}
-              className="rounded-2xl border border-brand-border bg-brand-surface/70 p-6 sm:p-8 backdrop-blur-md hover:border-brand-cyan/50 transition-all duration-300 flex flex-col justify-between group"
-            >
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <span className="text-xs font-mono text-brand-cyan uppercase tracking-wider">
-                    {project.category[currentLang]}
-                  </span>
-                  <span className="text-xs font-mono text-brand-emerald bg-brand-emerald/10 px-2 py-0.5 rounded border border-brand-emerald/20">
-                    {project.type.toUpperCase()}
-                  </span>
-                </div>
-
-                <h2 className="text-2xl font-bold text-brand-text mb-3 group-hover:text-brand-cyan transition-colors">
-                  {project.title[currentLang]}
-                </h2>
-
-                <p className="text-sm text-brand-muted leading-relaxed mb-6">
-                  {project.shortDescription[currentLang]}
-                </p>
-              </div>
-
-              <div>
-                <div className="flex flex-wrap gap-2 mb-6 pt-3 border-t border-brand-border/40">
-                  {project.technologies.map((t) => (
-                    <span
-                      key={t}
-                      className="rounded bg-brand-surface-elevated px-2.5 py-1 text-xs font-mono text-brand-muted"
-                    >
-                      {t}
-                    </span>
-                  ))}
-                </div>
-
-                <Link to={`/${currentLang}/portfolio/${project.slug}`}>
-                  <Button variant="secondary" size="sm" icon={<ArrowUpRight className="h-3.5 w-3.5" />}>
-                    {isRtl ? 'تفاصيل المشروع' : 'View Project Details'}
-                  </Button>
-                </Link>
-              </div>
+        {/* Projects Grid or Honest Empty State */}
+        {filteredProjects.length === 0 ? (
+          <div className="rounded-2xl border border-brand-border/60 bg-brand-surface/50 p-10 text-center space-y-3 max-w-xl mx-auto">
+            <h2 className="text-lg font-bold text-brand-text">
+              {isRtl ? 'مشاريع WordPress ستُضاف قريباً' : 'WordPress projects will be added later'}
+            </h2>
+            <p className="text-sm text-brand-muted leading-relaxed">
+              {isRtl
+                ? 'أعمل حالياً على تجهيز تفاصيل وصور مشاريع WordPress الخاصة بي لإضافتها هنا لاحقاً. حالياً يمكنك تصفح مشاريع MERN Stack.'
+                : 'I will add my WordPress projects here later with real details and screenshots. In the meantime, feel free to browse my MERN Stack projects.'}
+            </p>
+            <div className="pt-2">
+              <Button variant="secondary" size="sm" onClick={() => handleFilter('all')}>
+                {isRtl ? 'عرض كل المشاريع' : 'Show All Projects'}
+              </Button>
             </div>
-          ))}
-        </div>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {filteredProjects.map((project) => (
+              <div
+                key={project.id}
+                className="rounded-2xl border border-brand-border bg-brand-surface/70 p-6 sm:p-8 backdrop-blur-md hover:border-brand-cyan/50 transition-all duration-300 flex flex-col justify-between group"
+              >
+                <div>
+                  <div className="flex items-center justify-between mb-4">
+                    <span className="text-xs font-mono text-brand-cyan uppercase tracking-wider">
+                      {project.category[currentLang]}
+                    </span>
+                    <span className="text-xs font-mono text-brand-emerald bg-brand-emerald/10 px-2 py-0.5 rounded border border-brand-emerald/20">
+                      {project.type.toUpperCase()}
+                    </span>
+                  </div>
+
+                  <h2 className="text-2xl font-bold text-brand-text mb-3 group-hover:text-brand-cyan transition-colors">
+                    {project.title[currentLang]}
+                  </h2>
+
+                  <p className="text-sm text-brand-muted leading-relaxed mb-6">
+                    {project.shortDescription[currentLang]}
+                  </p>
+                </div>
+
+                <div>
+                  <div className="flex flex-wrap gap-2 mb-6 pt-3 border-t border-brand-border/40">
+                    {project.technologies.map((t) => (
+                      <span
+                        key={t}
+                        className="rounded bg-brand-surface-elevated px-2.5 py-1 text-xs font-mono text-brand-muted"
+                      >
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+
+                  <Link to={`/${currentLang}/portfolio/${project.slug}`}>
+                    <Button variant="secondary" size="sm" icon={<ArrowUpRight className="h-3.5 w-3.5" />}>
+                      {isRtl ? 'تفاصيل المشروع' : 'View Details'}
+                    </Button>
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
       </Container>
     </div>
   );

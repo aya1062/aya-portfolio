@@ -36,8 +36,8 @@ export const CustomDevServicePage: React.FC = () => {
 
             <p className="text-base sm:text-lg text-brand-muted max-w-2xl leading-relaxed">
               {isRtl
-                ? 'تطوير تطبيقات ويب كاملة باستخدام MERN Stack مع تركيز قوي على الـ Backend وتصميم RESTful APIs، التوثيق بـ JWT والصلاحيات (RBAC)، وقواعد بيانات MongoDB، والميزات الفورية باستخدام Socket.io.'
-                : 'Full-stack MERN web applications with a strong backend focus: RESTful API design, JWT authentication, role-based authorization, MongoDB schemas, and real-time features with Socket.io.'}
+                ? 'أطوّر تطبيقات ويب كاملة باستخدام MERN Stack — من واجهات React وNext.js المتجاوبة، إلى واجهات RESTful APIs، والتوثيق بـ JWT والصلاحيات، وقواعد بيانات MongoDB، والميزات الفورية بـ Socket.io.'
+                : 'I build MERN Stack web applications across frontend and backend — from responsive React and Next.js interfaces to RESTful APIs, JWT auth and roles, MongoDB schemas, and real-time features with Socket.io.'}
             </p>
 
             <div className="flex flex-wrap gap-2 pt-2">
