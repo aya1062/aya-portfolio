@@ -18,6 +18,8 @@ export interface Project {
   features?: LocalizedString[];
   technologies: string[];
   metrics?: { label: LocalizedString; value: string }[];
+  sourceNote?: LocalizedString;
+  period?: LocalizedString;
   isFeatured: boolean;
   type: 'mern' | 'wordpress' | 'custom';
   links?: {

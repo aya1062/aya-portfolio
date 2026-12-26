@@ -5,7 +5,7 @@ import { Badge } from '../../components/ui/Badge';
 import { Button } from '../../components/ui/Button';
 import { useLanguage } from '../../hooks/useLanguage';
 import { projects } from '../../data/projects';
-import { ArrowLeft, ArrowUpRight, FolderX } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, FolderX, Info, CheckCircle2 } from 'lucide-react';
 
 export const CaseStudyPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -61,9 +61,17 @@ export const CaseStudyPage: React.FC = () => {
           </Link>
         </div>
 
+        {/* Incomplete data note when project still awaits final assets */}
+        {project.sourceNote && (
+          <div className="mb-8 flex items-center gap-2.5 rounded-xl border border-brand-cyan/30 bg-brand-cyan/5 p-4 text-xs text-brand-muted">
+            <Info className="h-4 w-4 text-brand-cyan shrink-0" />
+            <span>{project.sourceNote[currentLang]}</span>
+          </div>
+        )}
+
         {/* Case Study Header */}
         <div className="space-y-4 mb-12">
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3">
             <Badge variant="cyan" dot>
               {project.category[currentLang]}
             </Badge>
@@ -81,56 +89,92 @@ export const CaseStudyPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Structured Sections Blueprint */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
-          <div className="rounded-xl border border-brand-border bg-brand-surface/60 p-6 space-y-2">
-            <h2 className="text-xs font-mono text-brand-cyan uppercase tracking-wider">
-              {isRtl ? '01 — الهدف والتحدي' : '01 — The Goal'}
-            </h2>
-            <p className="text-sm text-brand-muted leading-relaxed">
-              {isRtl
-                ? 'فهم متطلبات المشروع وتحويلها إلى هيكل تقني واضح يسهل على المستخدمين إنجاز مهامهم وعلى الإدارة متابعة العمليات.'
-                : 'Understanding the practical requirements and creating a clear digital structure that serves both end-users and administrators.'}
-            </p>
-          </div>
+        {/* Real Project-Specific Sections (only rendered when real data exists) */}
+        {(project.challenge || project.role || project.approach) && (
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            {project.challenge && (
+              <div className="rounded-xl border border-brand-border bg-brand-surface/60 p-6 space-y-2">
+                <h2 className="text-xs font-mono text-brand-cyan uppercase tracking-wider">
+                  {isRtl ? '01 — المشكلة والاحتياج' : '01 — The Need'}
+                </h2>
+                <p className="text-sm text-brand-muted leading-relaxed">
+                  {project.challenge[currentLang]}
+                </p>
+              </div>
+            )}
 
-          <div className="rounded-xl border border-brand-border bg-brand-surface/60 p-6 space-y-2">
-            <h2 className="text-xs font-mono text-brand-emerald uppercase tracking-wider">
-              {isRtl ? '02 — دوري في المشروع' : '02 — My Role'}
-            </h2>
-            <p className="text-sm text-brand-muted leading-relaxed">
-              {isRtl
-                ? 'تطوير الواجهات الأمامية التفاعلية، وبناء النماذج وقواعد البيانات، وربط واجهات برمجة التطبيقات (APIs).'
-                : 'Developing the interactive frontend, setting up database models, and integrating responsive REST APIs.'}
-            </p>
-          </div>
+            {project.role && (
+              <div className="rounded-xl border border-brand-border bg-brand-surface/60 p-6 space-y-2">
+                <h2 className="text-xs font-mono text-brand-emerald uppercase tracking-wider">
+                  {isRtl ? '02 — دوري في المشروع' : '02 — My Role'}
+                </h2>
+                <p className="text-sm text-brand-muted leading-relaxed">
+                  {project.role[currentLang]}
+                </p>
+              </div>
+            )}
 
-          <div className="rounded-xl border border-brand-border bg-brand-surface/60 p-6 space-y-2">
-            <h2 className="text-xs font-mono text-brand-blue uppercase tracking-wider">
-              {isRtl ? '03 — أسلوب التنفيذ' : '03 — Implementation'}
+            {project.approach && (
+              <div className="rounded-xl border border-brand-border bg-brand-surface/60 p-6 space-y-2">
+                <h2 className="text-xs font-mono text-brand-blue uppercase tracking-wider">
+                  {isRtl ? '03 — أسلوب التنفيذ' : '03 — Implementation'}
+                </h2>
+                <p className="text-sm text-brand-muted leading-relaxed">
+                  {project.approach[currentLang]}
+                </p>
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* Key Features (when verified) */}
+        {project.features && project.features.length > 0 && (
+          <div className="rounded-2xl border border-brand-border bg-brand-surface/60 p-6 sm:p-8 mb-12 space-y-4">
+            <h2 className="text-sm font-mono text-brand-cyan uppercase tracking-wider">
+              {isRtl ? 'أبرز ما تم تنفيذه' : 'Key Work & Features'}
             </h2>
-            <p className="text-sm text-brand-muted leading-relaxed">
-              {isRtl
-                ? 'الاعتماد على بنية كود نظيفة ومنظمة بدون تعقيدات زائدة، لضمان استقرار وسرعة الأداء وسهولة التطوير المستقبلي.'
-                : 'Writing clean, modular code with minimal dependencies to ensure solid performance and straightforward future maintenance.'}
-            </p>
+            <ul className="space-y-3">
+              {project.features.map((feat, i) => (
+                <li key={i} className="flex items-start gap-2.5 text-sm text-brand-text/90">
+                  <CheckCircle2 className="h-4 w-4 text-brand-emerald shrink-0 mt-0.5" />
+                  <span>{feat[currentLang]}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {/* Technologies */}
+        <div className="rounded-2xl border border-brand-border/60 bg-brand-surface/40 p-6 mb-12">
+          <h2 className="text-xs font-mono text-brand-muted uppercase tracking-wider mb-3">
+            {isRtl ? 'التقنيات المستخدمة' : 'Tech Stack'}
+          </h2>
+          <div className="flex flex-wrap gap-2">
+            {project.technologies.map((tech) => (
+              <span
+                key={tech}
+                className="rounded-md bg-brand-surface-elevated border border-brand-border/50 px-3 py-1 text-xs font-mono text-brand-text"
+              >
+                {tech}
+              </span>
+            ))}
           </div>
         </div>
 
-        {/* Case Study Callout */}
+        {/* Callout */}
         <div className="p-8 rounded-2xl border border-brand-border bg-brand-surface-elevated/80 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-1">
             <h3 className="text-base font-bold text-brand-text">
-              {isRtl ? 'عجبك أسلوب العمل وحابب نبدأ في مشروعك؟' : 'Interested in working together on a project?'}
+              {isRtl ? 'حابب نتكلم عن مشروع أو فرصة عمل مشابهة؟' : 'Interested in discussing a similar project or role?'}
             </h3>
             <p className="text-xs text-brand-muted">
-              {isRtl ? 'يسعدني مناقشة فكرتك ومتطلباتك التقنية.' : "Let's discuss your requirements and how I can help."}
+              {isRtl ? 'تقدر تتواصل معايا مباشرة عبر البريد أو صفحة التواصل.' : 'Reach out directly to discuss your requirements.'}
             </p>
           </div>
 
           <Link to={`/${currentLang}/contact`}>
             <Button variant="primary" icon={<ArrowUpRight className="h-4 w-4" />}>
-              {isRtl ? 'تواصل معي' : "Get in Touch"}
+              {isRtl ? 'تواصل معي' : 'Get in Touch'}
             </Button>
           </Link>
         </div>

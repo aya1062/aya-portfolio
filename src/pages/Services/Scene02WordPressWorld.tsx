@@ -30,60 +30,60 @@ const wpCategories: WpCategory[] = [
     badgeAr: 'حضور رسمي وموثوق',
     descEn: 'Strategic company websites designed to establish trust, clearly articulate services, and turn visitors into qualified client inquiries.',
     descAr: 'مواقع متكاملة تعكس قوة علامتك التجارية، وتبرز خدماتك بوضوح، وتحوّل الزوار إلى عملاء فعليين بفضل هيكلة تجربة مستخدم مدروسة.',
-    highlightsEn: ['Custom Gutenberg Blocks', 'Fast Page Load (<1.2s)', 'Bilingual Arabic & English', 'Lead Capture Workflows'],
-    highlightsAr: ['كتل جوتنبرج مخصصة بالكامل', 'سرعة تحميل فائقة (أقل من ثانية ونصف)', 'دعم ثنائي اللغة احترافي (عربي/إنجليزي)', 'مسارات تحويل وتواصل فعالة'],
+    highlightsEn: ['Custom Gutenberg Blocks', 'Responsive Layouts', 'Bilingual Arabic & English', 'Clear Contact Flows'],
+    highlightsAr: ['كتل Gutenberg مخصصة', 'تصميم متجاوب لجميع الشاشات', 'دعم العربية والإنجليزية', 'نماذج تواصل واضحة'],
     previewType: 'business',
   },
   {
     id: 'ecommerce',
     icon: ShoppingBag,
     titleEn: 'E-Commerce Stores (WooCommerce)',
-    titleAr: 'المتاجر الإلكترونية المخصصة',
-    badgeEn: 'High-Converting Checkout',
-    badgeAr: 'تجربة بيع سلسة وسريعة',
-    descEn: 'Frictionless online stores optimized for conversions, regional payment gateways, inventory management, and delightful mobile shopping.',
-    descAr: 'متاجر إلكترونية مصممة لرفع معدل البيع، متكاملة مع بوابات الدفع المحلية والعالمية، وإدارة مخزون مرنة وسهلة الاستخدام.',
-    highlightsEn: ['Seamless Multi-Step Checkout', 'Local Payment Gateways (Mada, Tap)', 'Mobile-First Catalog', 'Order & Inventory Sync'],
-    highlightsAr: ['إتمام شراء ميسر بخطوات واضحة', 'تكامل مع بوابات الدفع (مدى، تابل، فيزا)', 'تصفح استثنائي وسريع عبر الجوال', 'إدارة مبسطة للطلبات والمنتجات'],
+    titleAr: 'المتاجر الإلكترونية (WooCommerce)',
+    badgeEn: 'Organized Storefront',
+    badgeAr: 'إدارة منتجات وطلبات مرنة',
+    descEn: 'Online stores with clean product catalogs, straightforward checkout flows, and organized order and inventory management.',
+    descAr: 'متاجر إلكترونية بعرض واضح للمنتجات، ومسار شراء ميسر، وإدارة منظمة للطلبات والمخزون.',
+    highlightsEn: ['Straightforward Checkout', 'Payment Gateway Setup', 'Mobile-Friendly Catalog', 'Order & Inventory Management'],
+    highlightsAr: ['خطوات شراء واضحة وسلسة', 'إعداد بوابات الدفع المتفق عليها', 'عرض مريح للمنتجات على الموبايل', 'إدارة منظمة للطلبات والمخزون'],
     previewType: 'ecommerce',
   },
   {
     id: 'hotel',
     icon: Hotel,
-    titleEn: 'Hotel & Hospitality Platforms',
+    titleEn: 'Hotel & Hospitality Websites',
     titleAr: 'مواقع الفنادق والضيافة',
-    badgeEn: 'Direct Reservations',
-    badgeAr: 'حجوزات واستعراض مباشر',
-    descEn: 'Captivating visual showcases for boutique hotels, resorts, and vacation rentals with direct booking integrations that bypass high OTA commissions.',
-    descAr: 'واجهات استعراض جذابة للفنادق والشقق الفندقية، تتيح استعراض الغرف والمرافق وتلقي طلبات الحجز المباشر دون عمولات وسيطة.',
-    highlightsEn: ['Date-Picker & Room Filter', 'Room Spec Comparisons', 'High-Res Visual Galleries', 'Interactive Amenities Grid'],
-    highlightsAr: ['محدد تواريخ وفلترة للغرف', 'استعراض مواصفات ومزايا الأجنحة', 'معارض صور عالية الدقة بدون بطء', 'خريطة مرافق وخدمات تفاعلية'],
+    badgeEn: 'Direct Inquiries',
+    badgeAr: 'عرض الغرف وطلبات الحجز',
+    descEn: 'Clear visual showcases for hotels and apartments to present rooms, amenities, and direct booking or inquiry forms.',
+    descAr: 'واجهات واضحة للفنادق والوحدات الفندقية لعرض الغرف والمرافق واستقبال طلبات الحجز والاستفسارات مباشرة.',
+    highlightsEn: ['Date-Picker & Room Listing', 'Room Details & Specs', 'Photo Galleries', 'Amenities Overview'],
+    highlightsAr: ['محدد تواريخ وقائمة الغرف', 'تفاصيل ومواصفات الوحدات', 'معارض صور منظمة', 'عرض المرافق والخدمات'],
     previewType: 'hotel',
   },
   {
     id: 'realestate',
     icon: Home,
-    titleEn: 'Real Estate & Property Portals',
-    titleAr: 'مواقع العقارات والمجمعات السكنية',
-    badgeEn: 'Interactive Listings',
-    badgeAr: 'استعراض وتصفية متقدمة',
-    descEn: 'Modern property platforms featuring dynamic filters, floor-plan showcases, neighborhood highlights, and seamless WhatsApp inquiry routing.',
-    descAr: 'منصات عقارية متطورة توفر فلترة متقدمة للوحدات، واستعراض المخططات والمواقع، مع إمكانية التواصل الفوري عبر الواتساب.',
-    highlightsEn: ['Dynamic Property Filtering', 'Floor Plan & Virtual Showcase', 'Location & Amenity Maps', 'Instant WhatsApp Inquiries'],
-    highlightsAr: ['تصفية متطورة حسب المساحة والسعر', 'استعراض المخططات الهندسية', 'خرائط الخدمات والأحياء المحيطة', 'تواصل مباشر لحجز المعاينة'],
+    titleEn: 'Real Estate & Property Websites',
+    titleAr: 'مواقع العقارات والوحدات',
+    badgeEn: 'Structured Listings',
+    badgeAr: 'تصفية وعرض منظم',
+    descEn: 'Property websites with clear category filters, structured unit details, location highlights, and direct inquiry actions.',
+    descAr: 'مواقع عقارية بتصفية واضحة حسب نوع الوحدة، وعرض منظم للتفاصيل والموقع مع أزرار تواصل مباشرة.',
+    highlightsEn: ['Property Filtering', 'Structured Unit Details', 'Location Overview', 'Direct Inquiry Links'],
+    highlightsAr: ['تصفية العقارات حسب النوع', 'عرض منظم لتفاصيل كل وحدة', 'توضيح الموقع والمزايا', 'تواصل مباشر للاستفسار'],
     previewType: 'realestate',
   },
   {
     id: 'maintenance',
     icon: RefreshCw,
-    titleEn: 'Website Redesign & Modernization',
-    titleAr: 'إعادة التطوير والصيانة الدورية',
-    badgeEn: 'Speed & Security Boost',
-    badgeAr: 'تحسين السرعة والأمان',
-    descEn: 'Transform legacy, slow, or cluttered WordPress sites into lightning-fast, secure, and modern digital assets with ongoing care.',
-    descAr: 'تحديث المواقع القديمة أو البطيئة بالكامل، وتنظيف الأكواد، وتسريع الأداء إلى درجات قياسية في Google PageSpeed مع حماية دورية.',
-    highlightsEn: ['Core Web Vitals Optimization', 'Security Hardening & Cleanups', 'Theme & Plugin Refactoring', 'Regular Automated Backups'],
-    highlightsAr: ['تحسين مؤشرات أداء الويب الأساسية', 'تعزيز الحماية ضد الثغرات', 'إعادة هيكلة القوالب والإضافات', 'نسخ احتياطي دوري ومراقبة مستمرة'],
+    titleEn: 'Website Redesign & Maintenance',
+    titleAr: 'إعادة التطوير والصيانة',
+    badgeEn: 'Clean Up & Improve',
+    badgeAr: 'تحسين الأداء والاستقرار',
+    descEn: 'Updating existing WordPress websites by fixing technical issues, cleaning up outdated themes or plugins, and improving responsiveness and usability.',
+    descAr: 'تحديث مواقع WordPress القائمة، وحل المشكلات التقنية، وتنظيف القوالب والإضافات القديمة، وتحسين التجاوب وسهولة الاستخدام.',
+    highlightsEn: ['Performance Tuning', 'Bug Fixing & Updates', 'Theme & Plugin Cleanup', 'Backup & Basic Hardening'],
+    highlightsAr: ['تحسين سرعة واستقرار الموقع', 'إصلاح الأخطاء والتحديثات', 'تنظيم القوالب والإضافات', 'نسخ احتياطي وإجراءات أمان أساسية'],
     previewType: 'maintenance',
   },
 ];
@@ -111,7 +111,7 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
         
         {/* Section Header */}
         <div className={cn('mb-12 max-w-2xl', isRtl ? 'text-right ml-auto' : 'text-left')}>
-          <div className={cn('flex items-center gap-3 mb-4', isRtl ? 'justify-end flex-row-reverse' : '')}>
+          <div className="flex items-center gap-3 mb-4">
             <span className="font-mono text-xs text-brand-emerald font-bold tracking-[0.2em] uppercase">02</span>
             <span className="w-8 h-px bg-brand-emerald/40" />
             <span className="font-mono text-xs text-brand-muted uppercase tracking-widest">
@@ -169,7 +169,7 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
           
           {/* Narrative & Concrete Features */}
           <div className={cn('lg:col-span-5 space-y-6', isRtl ? 'text-right lg:order-2' : 'text-left lg:order-1')}>
-            <div className={cn('inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-emerald/40 bg-brand-emerald/10 font-mono text-xs text-brand-emerald', isRtl && 'flex-row-reverse')}>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-emerald/40 bg-brand-emerald/10 font-mono text-xs text-brand-emerald">
               <IconComponent className="w-3.5 h-3.5" />
               <span>{isRtl ? current.badgeAr : current.badgeEn}</span>
             </div>
@@ -188,7 +188,7 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
               </span>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {(isRtl ? current.highlightsAr : current.highlightsEn).map((item, idx) => (
-                  <div key={idx} className={cn('flex items-start gap-2', isRtl && 'flex-row-reverse')}>
+                  <div key={idx} className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-brand-emerald shrink-0 mt-0.5" />
                     <span className="text-xs text-brand-text/90 font-medium">{item}</span>
                   </div>
@@ -209,10 +209,10 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
                   <span className="w-2.5 h-2.5 rounded-full bg-brand-emerald/60" />
                 </div>
                 <div className="flex-1 max-w-xs mx-4 bg-brand-bg/80 rounded-md px-3 py-1 border border-brand-border/30 text-center font-mono text-[11px] text-brand-muted truncate">
-                  https://preview.aya.dev/wp/{current.id}
+                  {isRtl ? `نموذج تخطيط توضيحي — ${current.id}` : `illustrative-layout://${current.id}`}
                 </div>
                 <div className="font-mono text-[10px] text-brand-emerald bg-brand-emerald/10 px-2 py-0.5 rounded border border-brand-emerald/30">
-                  WordPress &bull; Gutenberg
+                  WordPress • Gutenberg
                 </div>
               </div>
 
@@ -224,10 +224,10 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
                   <div className="space-y-4">
                     <div className="h-28 rounded-xl bg-gradient-to-r from-brand-emerald/15 via-brand-cyan/10 to-transparent p-5 flex flex-col justify-center border border-brand-border/40">
                       <div className="w-16 h-2 rounded bg-brand-emerald/60 mb-2" />
-                      <div className="w-48 h-4 rounded bg-brand-text/90 mb-2 font-bold text-xs flex items-center">
-                        Acme Consulting & Advisory
+                      <div className="text-brand-text/90 mb-2 font-bold text-xs">
+                        {isRtl ? 'نموذج موقع شركة' : 'Illustrative Company Site'}
                       </div>
-                      <div className="w-64 h-2 rounded bg-brand-muted/40" />
+                      <div className="w-48 h-2 rounded bg-brand-muted/40" />
                     </div>
                     <div className="grid grid-cols-3 gap-3">
                       {[1, 2, 3].map((i) => (
@@ -245,25 +245,23 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
                 {current.previewType === 'ecommerce' && (
                   <div className="space-y-4">
                     <div className="flex items-center justify-between pb-3 border-b border-brand-border/30">
-                      <div className="w-24 h-3 rounded bg-brand-emerald/60 font-bold text-[10px] flex items-center">
-                        BOUTIQUE STORE
+                      <div className="text-brand-emerald font-bold text-[11px] font-mono">
+                        {isRtl ? 'نموذج متجر إلكتروني' : 'DEMO STOREFRONT'}
                       </div>
-                      <div className="flex gap-2">
-                        <div className="px-2 py-1 rounded bg-brand-surface border border-brand-border text-[10px] font-mono text-brand-cyan">
-                          Cart (2 items)
-                        </div>
+                      <div className="px-2 py-1 rounded bg-brand-surface border border-brand-border text-[10px] font-mono text-brand-cyan">
+                        {isRtl ? 'سلة التسوق' : 'Shopping Cart'}
                       </div>
                     </div>
                     <div className="grid grid-cols-3 gap-3">
                       {[1, 2, 3].map((i) => (
                         <div key={i} className="rounded-lg border border-brand-border/40 overflow-hidden bg-brand-surface/60">
                           <div className="h-16 bg-gradient-to-b from-brand-emerald/10 to-brand-cyan/10 flex items-center justify-center font-mono text-[10px] text-brand-muted">
-                            Product #{i}
+                            {isRtl ? `منتج ${i}` : `Item ${i}`}
                           </div>
                           <div className="p-2 space-y-1">
                             <div className="w-16 h-2 rounded bg-brand-text/80" />
                             <div className="flex justify-between items-center text-[10px] text-brand-emerald font-mono">
-                              <span>$120.00</span>
+                              <span>{isRtl ? 'السعر' : 'Price'}</span>
                               <span className="w-4 h-4 rounded bg-brand-emerald/20 flex items-center justify-center">+</span>
                             </div>
                           </div>
@@ -278,7 +276,7 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
                   <div className="space-y-4">
                     <div className="h-28 rounded-xl bg-gradient-to-r from-brand-emerald/20 via-brand-surface to-brand-bg p-4 flex flex-col justify-end border border-brand-border/40 relative overflow-hidden">
                       <div className="absolute top-3 right-3 px-2 py-0.5 rounded bg-brand-bg/80 border border-brand-border text-[9px] font-mono text-brand-cyan">
-                        5-Star Hospitality
+                        {isRtl ? 'نموذج عرض فندقي' : 'Hospitality Layout'}
                       </div>
                       <div className="w-36 h-3 rounded bg-brand-text font-bold text-xs" />
                       <div className="w-24 h-2 rounded bg-brand-muted/50 mt-1" />
@@ -286,19 +284,19 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
                     {/* Booking Bar Mockup */}
                     <div className="p-3 rounded-lg border border-brand-emerald/40 bg-brand-emerald/5 grid grid-cols-4 gap-2 items-center text-center font-mono text-[9px]">
                       <div className="border-r border-brand-border/30 pr-1">
-                        <span className="text-brand-muted block">CHECK-IN</span>
-                        <span className="text-brand-text font-bold">14 NOV</span>
+                        <span className="text-brand-muted block">{isRtl ? 'الوصول' : 'CHECK-IN'}</span>
+                        <span className="text-brand-text font-bold">—</span>
                       </div>
                       <div className="border-r border-brand-border/30 pr-1">
-                        <span className="text-brand-muted block">CHECK-OUT</span>
-                        <span className="text-brand-text font-bold">18 NOV</span>
+                        <span className="text-brand-muted block">{isRtl ? 'المغادرة' : 'CHECK-OUT'}</span>
+                        <span className="text-brand-text font-bold">—</span>
                       </div>
                       <div className="border-r border-brand-border/30 pr-1">
-                        <span className="text-brand-muted block">GUESTS</span>
-                        <span className="text-brand-text font-bold">2 ADULTS</span>
+                        <span className="text-brand-muted block">{isRtl ? 'النزلاء' : 'GUESTS'}</span>
+                        <span className="text-brand-text font-bold">—</span>
                       </div>
                       <div className="bg-brand-emerald text-brand-bg font-bold py-1 rounded">
-                        RESERVE
+                        {isRtl ? 'تحقق' : 'CHECK'}
                       </div>
                     </div>
                   </div>
@@ -308,21 +306,29 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
                 {current.previewType === 'realestate' && (
                   <div className="space-y-4">
                     <div className="grid grid-cols-3 gap-2 p-2 rounded-lg bg-brand-bg/70 border border-brand-border/30 font-mono text-[10px]">
-                      <div className="bg-brand-surface rounded p-1 text-center text-brand-cyan">All Properties</div>
-                      <div className="p-1 text-center text-brand-muted">Villas (12)</div>
-                      <div className="p-1 text-center text-brand-muted">Duplexes (8)</div>
+                      <div className="bg-brand-surface rounded p-1 text-center text-brand-cyan">
+                        {isRtl ? 'كل الوحدات' : 'All Listings'}
+                      </div>
+                      <div className="p-1 text-center text-brand-muted">{isRtl ? 'فئة أ' : 'Category A'}</div>
+                      <div className="p-1 text-center text-brand-muted">{isRtl ? 'فئة ب' : 'Category B'}</div>
                     </div>
                     <div className="grid grid-cols-2 gap-3">
                       {[1, 2].map((i) => (
                         <div key={i} className="rounded-xl border border-brand-border/40 overflow-hidden bg-brand-surface/50">
                           <div className="h-16 bg-gradient-to-tr from-brand-emerald/15 to-brand-blue/15 p-2 flex justify-between items-start">
-                            <span className="px-1.5 py-0.5 rounded bg-brand-bg/80 text-[8px] font-mono text-brand-emerald">Featured</span>
-                            <span className="text-[10px] font-mono font-bold text-brand-text">$450,000</span>
+                            <span className="px-1.5 py-0.5 rounded bg-brand-bg/80 text-[8px] font-mono text-brand-emerald">
+                              {isRtl ? 'نموذج' : 'Sample'}
+                            </span>
+                            <span className="text-[10px] font-mono font-bold text-brand-text">
+                              {isRtl ? 'السعر' : 'Price'}
+                            </span>
                           </div>
                           <div className="p-2 space-y-1 font-mono text-[10px]">
-                            <div className="text-brand-text font-semibold">Luxury Horizon Villa {i}</div>
+                            <div className="text-brand-text font-semibold">
+                              {isRtl ? `وحدة سكنية ${i}` : `Property Listing ${i}`}
+                            </div>
                             <div className="text-brand-muted text-[9px] flex gap-2">
-                              <span>4 Beds</span> &bull; <span>3 Baths</span> &bull; <span>380m²</span>
+                              <span>{isRtl ? 'الغرف' : 'Rooms'}</span> • <span>{isRtl ? 'المساحة' : 'Area'}</span>
                             </div>
                           </div>
                         </div>
@@ -335,20 +341,36 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
                 {current.previewType === 'maintenance' && (
                   <div className="space-y-4">
                     <div className="grid grid-cols-2 gap-3">
-                      <div className="p-4 rounded-xl border border-red-500/20 bg-red-500/5">
-                        <span className="font-mono text-[10px] text-red-400 block mb-1">LEGACY STATE</span>
-                        <div className="text-xl font-bold font-mono text-red-400">42 / 100</div>
-                        <p className="text-[10px] text-brand-muted mt-1">Slow load (4.8s), bloated theme</p>
+                      <div className="p-4 rounded-xl border border-brand-border/40 bg-brand-surface/50">
+                        <span className="font-mono text-[10px] text-brand-muted block mb-1">
+                          {isRtl ? 'قبل التطوير' : 'BEFORE'}
+                        </span>
+                        <div className="text-sm font-bold text-brand-text">
+                          {isRtl ? 'قالب قديم وأخطاء متكررة' : 'Outdated theme & bugs'}
+                        </div>
+                        <p className="text-[10px] text-brand-muted mt-1">
+                          {isRtl ? 'إضافات غير مستخدمة وتنسيق غير متجاوب' : 'Unused plugins & layout issues'}
+                        </p>
                       </div>
                       <div className="p-4 rounded-xl border border-brand-emerald/40 bg-brand-emerald/10">
-                        <span className="font-mono text-[10px] text-brand-emerald block mb-1">AFTER OPTIMIZATION</span>
-                        <div className="text-xl font-bold font-mono text-brand-emerald">98 / 100</div>
-                        <p className="text-[10px] text-brand-emerald/80 mt-1">Instant load (0.9s), hardened security</p>
+                        <span className="font-mono text-[10px] text-brand-emerald block mb-1">
+                          {isRtl ? 'بعد التحديث' : 'AFTER'}
+                        </span>
+                        <div className="text-sm font-bold text-brand-emerald">
+                          {isRtl ? 'مرتب ومتجاوب ومحدّث' : 'Clean, updated & responsive'}
+                        </div>
+                        <p className="text-[10px] text-brand-emerald/80 mt-1">
+                          {isRtl ? 'تحسين الاستقرار وسهولة الصيانة' : 'Better stability & maintainability'}
+                        </p>
                       </div>
                     </div>
                     <div className="p-3 rounded-lg border border-brand-border/30 bg-brand-surface/60 flex items-center justify-between font-mono text-[11px]">
-                      <span className="text-brand-text">Core Web Vitals Status</span>
-                      <span className="text-brand-emerald font-bold">&bull; ALL PASS</span>
+                      <span className="text-brand-text">
+                        {isRtl ? 'حالة التحديثات والتجاوب' : 'Updates & Responsiveness'}
+                      </span>
+                      <span className="text-brand-emerald font-bold">
+                        {isRtl ? 'توضيحي' : 'Demo Concept'}
+                      </span>
                     </div>
                   </div>
                 )}
@@ -357,9 +379,9 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
                 <div className="pt-3 border-t border-brand-border/30 flex items-center justify-between text-[11px] font-mono text-brand-muted">
                   <span className="flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-brand-emerald animate-pulse" />
-                    <span>{isRtl ? 'بنية مخصصة بالكامل' : 'Production-Ready Architecture'}</span>
+                    <span>{isRtl ? 'مخطط توضيحي فقط (ليس مشروع عميل)' : 'Illustrative layout (not a client metric)'}</span>
                   </span>
-                  <span className="text-brand-emerald">{isRtl ? 'عرض تفاعلي' : 'Interactive Preview'}</span>
+                  <span className="text-brand-emerald">{isRtl ? 'معاينة' : 'Preview'}</span>
                 </div>
               </div>
 

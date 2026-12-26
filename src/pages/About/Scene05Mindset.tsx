@@ -180,11 +180,11 @@ export const Scene05Mindset: React.FC<Scene05Props> = ({ isRtl }) => {
 
         {/* Section Header */}
         <div className={cn('mb-14 max-w-2xl', isRtl ? 'text-right ml-auto' : 'text-left')}>
-          <div className={cn('flex items-center gap-3 mb-4', isRtl ? 'justify-end flex-row-reverse' : '')}>
+          <div className="flex items-center gap-3 mb-4">
             <span className="font-mono text-xs text-brand-blue font-bold tracking-[0.2em] uppercase">05</span>
             <span className="w-8 h-px bg-brand-blue/40" />
             <span className="font-mono text-xs text-brand-muted uppercase tracking-widest">
-              {isRtl ? 'المنهجية والركائز' : 'The Mindset'}
+              {isRtl ? 'أسلوبي في العمل' : 'How I Approach Work'}
             </span>
           </div>
 
@@ -239,7 +239,7 @@ export const Scene05Mindset: React.FC<Scene05Props> = ({ isRtl }) => {
                   
                   {/* Left Column: Icon + Title + Tagline */}
                   <div className={cn('lg:col-span-5 space-y-4', isRtl ? 'text-right' : 'text-left')}>
-                    <div className={cn('flex items-center gap-4', isRtl && 'flex-row-reverse')}>
+                    <div className="flex items-center gap-4">
                       <div className={cn('w-12 h-12 rounded-2xl flex items-center justify-center border border-brand-border/40', c.iconBg)}>
                         <p.Icon />
                       </div>

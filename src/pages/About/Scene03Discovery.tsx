@@ -149,7 +149,7 @@ export const Scene03Discovery: React.FC<Scene03Props> = ({ isRtl }) => {
 
           {/* Left: Copy */}
           <div className={cn('space-y-6', isRtl ? 'text-right order-1 lg:order-1' : 'text-left order-2 lg:order-1')}>
-            <div className={cn('flex items-center gap-3', isRtl ? 'justify-end flex-row-reverse' : '')}>
+            <div className="flex items-center gap-3">
               <span className="font-mono text-xs text-brand-blue font-bold tracking-[0.2em] uppercase">03</span>
               <span className="w-8 h-px bg-brand-blue/40" />
               <span className="font-mono text-xs text-brand-muted uppercase tracking-widest">

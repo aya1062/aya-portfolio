@@ -260,7 +260,7 @@ export const Scene02Shift: React.FC<Scene02Props> = ({ isRtl }) => {
 
           {/* Left: Narrative text */}
           <div className={cn('space-y-6', isRtl ? 'text-right order-2 lg:order-2' : 'text-left order-2 lg:order-1')}>
-            <div className={cn('flex items-center gap-3', isRtl ? 'justify-end flex-row-reverse' : '')}>
+            <div className="flex items-center gap-3">
               <span className="font-mono text-xs text-brand-emerald font-bold tracking-[0.2em] uppercase">02</span>
               <span className="w-8 h-px bg-brand-emerald/40" />
               <span className="font-mono text-xs text-brand-muted uppercase tracking-widest">
@@ -390,7 +390,7 @@ export const Scene02Shift: React.FC<Scene02Props> = ({ isRtl }) => {
               <div className="px-4 py-2.5 bg-brand-surface/50 flex items-center justify-between font-mono text-[11px]">
                 <div className="flex items-center gap-2 text-brand-muted">
                   <span className="w-1.5 h-1.5 rounded-full bg-brand-emerald animate-pulse" />
-                  <span>{isRtl ? 'منطق الأعمال متكامل' : 'Business Logic &rarr; Code'}</span>
+                  <span>{isRtl ? 'منطق الأعمال ← كود عملي' : 'Business Logic → Code'}</span>
                 </div>
                 <span className="text-brand-cyan text-[10px] font-semibold">
                   UTF-8 &bull; TypeScript

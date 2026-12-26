@@ -96,7 +96,7 @@ export const Scene04HowIWork: React.FC<Scene04Props> = ({ isRtl }) => {
         
         {/* Section Header */}
         <div className={cn('mb-14 max-w-2xl', isRtl ? 'text-right ml-auto' : 'text-left')}>
-          <div className={cn('flex items-center gap-3 mb-4', isRtl ? 'justify-end flex-row-reverse' : '')}>
+          <div className="flex items-center gap-3 mb-4">
             <span className="font-mono text-xs text-brand-blue font-bold tracking-[0.2em] uppercase">04</span>
             <span className="w-8 h-px bg-brand-blue/40" />
             <span className="font-mono text-xs text-brand-muted uppercase tracking-widest">
@@ -150,7 +150,7 @@ export const Scene04HowIWork: React.FC<Scene04Props> = ({ isRtl }) => {
               >
                 <div>
                   {/* Step header: icon + number */}
-                  <div className={cn('flex items-center justify-between mb-4', isRtl && 'flex-row-reverse')}>
+                  <div className="flex items-center justify-between mb-4">
                     <div className={cn('w-10 h-10 rounded-xl flex items-center justify-center font-bold', c.iconBg)}>
                       <StepIcon className="w-5 h-5" />
                     </div>

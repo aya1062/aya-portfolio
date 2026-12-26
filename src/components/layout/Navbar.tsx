@@ -35,7 +35,6 @@ export const Navbar: React.FC = () => {
     { name: t('nav.about'), href: `/${currentLang}/about` },
     { name: t('nav.services'), href: `/${currentLang}/services` },
     { name: t('nav.work'), href: `/${currentLang}/portfolio` },
-    { name: t('nav.process'), href: `/${currentLang}#process` },
     { name: t('nav.contact'), href: `/${currentLang}/contact` },
   ];
 

@@ -4,7 +4,8 @@ import { useTranslation } from 'react-i18next';
 import { useLanguage } from '../../hooks/useLanguage';
 import { Container } from '../ui/Container';
 import { BrandLogo } from '../ui/BrandLogo';
-import { Sparkles, ArrowUpRight } from 'lucide-react';
+import { profile } from '../../data/profile';
+import { Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react';
 
 const currentYear = new Date().getFullYear();
 
@@ -24,14 +25,14 @@ export const Footer: React.FC = () => {
             <Link
               to={`/${currentLang}`}
               className="inline-block group outline-none"
-              aria-label={currentLang === 'ar' ? 'الصفحة الرئيسية — آية ستوديو ويب' : 'Home — AYA Web Studio'}
+              aria-label={isRtl ? 'الصفحة الرئيسية — آية أحمد' : 'Home — Aya Ahmed'}
             >
               <BrandLogo className="h-10 sm:h-11 group-hover:scale-105 group-hover:drop-shadow-[0_0_12px_rgba(34,211,238,0.4)] transition-all duration-300" />
             </Link>
             <p className="max-w-md text-sm text-brand-muted leading-relaxed">
               {isRtl
-                ? 'معرض الأعمال الشخصي لآية — مطورة مواقع وتطبيقات ويب متخصصة في ووردبريس وحلول MERN العملية.'
-                : "Personal portfolio of Aya — Web Developer specializing in custom WordPress sites and practical MERN web applications."}
+                ? `${profile.fullName.ar} — مطورة MERN Stack وWordPress. أبني تطبيقات ويب متكاملة، وواجهات RESTful APIs، ومواقع عملية.`
+                : `${profile.fullName.en} — Junior MERN Stack & WordPress Developer building full-stack web apps, RESTful APIs, and practical websites.`}
             </p>
             <div className="inline-flex items-center gap-2 rounded-full border border-brand-emerald/30 bg-brand-emerald/10 px-3 py-1 text-xs text-brand-emerald font-mono">
               <span className="h-2 w-2 rounded-full bg-brand-emerald animate-pulse" />
@@ -65,39 +66,49 @@ export const Footer: React.FC = () => {
                   {t('nav.work')}
                 </Link>
               </li>
+              <li>
+                <Link to={`/${currentLang}/contact`} className="hover:text-brand-text transition-colors">
+                  {t('nav.contact')}
+                </Link>
+              </li>
             </ul>
           </div>
 
-          {/* Specializations & Routes */}
+          {/* Direct Contact */}
           <div className="space-y-3">
             <h4 className="text-xs font-mono tracking-widest text-brand-emerald uppercase">
-              {isRtl ? 'المسارات التخصصية' : 'Capabilities'}
+              {isRtl ? 'التواصل المباشر' : 'Direct Contact'}
             </h4>
-            <ul className="space-y-2 text-sm text-brand-muted">
+            <ul className="space-y-2.5 text-sm text-brand-muted">
               <li>
-                <Link
-                  to={`/${currentLang}/services/wordpress`}
-                  className="inline-flex items-center gap-1 hover:text-brand-text transition-colors"
+                <a
+                  href={`mailto:${profile.email}`}
+                  className="inline-flex items-center gap-2 hover:text-brand-cyan transition-colors break-all"
                 >
-                  <span>{t('nav.servicesWordPress')}</span>
-                  <ArrowUpRight className="h-3 w-3 text-brand-emerald" />
-                </Link>
+                  <Mail className="h-3.5 w-3.5 text-brand-cyan shrink-0" />
+                  <span dir="ltr">{profile.email}</span>
+                </a>
               </li>
               <li>
-                <Link
-                  to={`/${currentLang}/services/custom-development`}
-                  className="inline-flex items-center gap-1 hover:text-brand-text transition-colors"
+                <a
+                  href={`tel:${profile.phoneHref}`}
+                  className="inline-flex items-center gap-2 hover:text-brand-emerald transition-colors"
                 >
-                  <span>{t('nav.servicesCustom')}</span>
-                  <ArrowUpRight className="h-3 w-3 text-brand-cyan" />
-                </Link>
+                  <Phone className="h-3.5 w-3.5 text-brand-emerald shrink-0" />
+                  <span dir="ltr">{profile.phone}</span>
+                </a>
               </li>
-              <li>
+              <li className="inline-flex items-center gap-2 text-brand-muted">
+                <MapPin className="h-3.5 w-3.5 text-brand-blue shrink-0" />
+                <span>{profile.location[currentLang]}</span>
+              </li>
+              <li className="pt-1">
                 <Link
-                  to={`/${currentLang}/contact`}
-                  className="hover:text-brand-text transition-colors"
+                  to={`/${currentLang}/services`}
+                  className="inline-flex items-center gap-1 text-xs font-mono text-brand-cyan hover:underline"
                 >
-                  {t('nav.contact')}
+                  <span>{isRtl ? 'عرض الخدمات' : 'Explore Services'}</span>
+                  <ArrowUpRight className="h-3 w-3" />
                 </Link>
               </li>
             </ul>
@@ -106,14 +117,11 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Bar */}
         <div className="flex flex-col sm:flex-row items-center justify-between border-t border-brand-border/40 pt-6 text-xs text-brand-muted font-mono gap-4">
-          <p>© {currentYear} AYA. {t('common.allRightsReserved')}.</p>
-          <div className="flex items-center gap-4">
-            <span className="flex items-center gap-1 text-brand-cyan/80">
-              <Sparkles className="h-3 w-3" />
-              <span>Aurora Design System</span>
-            </span>
+          <p>© {currentYear} {profile.shortName[currentLang]}. {t('common.allRightsReserved')}.</p>
+          <div className="flex items-center gap-3">
+            <span>{profile.location[currentLang]}</span>
             <span className="text-brand-border">|</span>
-            <span>MERN & WordPress</span>
+            <span>MERN Stack & WordPress</span>
           </div>
         </div>
       </Container>

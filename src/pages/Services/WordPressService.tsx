@@ -36,8 +36,8 @@ export const WordPressServicePage: React.FC = () => {
 
             <p className="text-base sm:text-lg text-brand-muted max-w-2xl leading-relaxed">
               {isRtl
-                ? 'مواقع احترافية وسريعة، كتل جوتنبرج مخصصة، تكامل سلس مع بوابات الدفع، ولوحات تحكم واضحة بدون تعقيد. تجربة التجميع التفاعلي ستُنفذ بالكامل في مرحلتها المخصصة.'
-                : 'High-performance bespoke WordPress websites, custom Gutenberg blocks, WooCommerce integration, and clean administration. The scroll-driven assembly experience will be fully implemented in its designated phase.'}
+                ? 'مواقع WordPress مرنة وسهلة الإدارة للشركات والمتاجر الإلكترونية والوحدات الفندقية والعقارية، مع كتل Gutenberg مخصصة وصيانة وتحديث المواقع القائمة.'
+                : 'Flexible, easy-to-manage WordPress websites for businesses, online stores, hospitality, and real estate, alongside custom Gutenberg blocks and site maintenance.'}
             </p>
 
             <div className="flex flex-wrap gap-2 pt-2">

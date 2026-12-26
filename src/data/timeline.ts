@@ -4,91 +4,91 @@ export const timelineMilestones: TimelineMilestone[] = [
   {
     step: '01',
     title: {
-      en: 'THE FOUNDATION',
-      ar: 'البداية والتأسيس',
+      en: '2018 – 2022',
+      ar: '2018 – 2022',
     },
     subtitle: {
-      en: 'Accounting & Business Foundations',
-      ar: 'المحاسبة وفهم الأعمال',
+      en: "Bachelor's in Business Administration — Aswan University",
+      ar: 'بكالوريوس إدارة الأعمال — جامعة أسوان',
     },
     description: {
-      en: 'Learning to think logically, dissect balance sheets and financial models, and understand how businesses operate from the inside out.',
-      ar: 'تعلّم التفكير المنطقي والتحليلي، وفهم كيفية سير العمليات التجارية وحركة المشاريع والشركات من الداخل.',
+      en: 'Faculty of Commerce, Grade: Very Good. Built strong foundations in structured thinking, accounting, and business operations.',
+      ar: 'كلية التجارة، تقدير جيد جداً. أساس متين في التفكير المنظم والمحاسبة وفهم سير الأعمال.',
     },
   },
   {
     step: '02',
     title: {
-      en: 'THE SPARK',
-      ar: 'بداية الشغف',
+      en: '2020 – 2022',
+      ar: '2020 – 2022',
     },
     subtitle: {
-      en: 'Discovering Programming',
-      ar: 'اكتشاف عالم البرمجة',
+      en: 'Volunteer — GDSC & UCCD Aswan',
+      ar: 'عمل تطوعي — GDSC وUCCD أسوان',
     },
     description: {
-      en: 'Realizing that rather than only operating software and reading financial outputs, my true passion was architecting and creating digital solutions from scratch.',
-      ar: 'اكتشاف أن الرغبة الحقيقية لم تكن في استخدام الأنظمة المحاسبية الجاهزة، بل في صناعة وهندسة الحلول الرقمية بنفسي.',
+      en: 'Organized tech events with GDSC Aswan (2020–2021) and coordinated student activities and communication with UCCD Aswan (2020–2022).',
+      ar: 'المشاركة في تنظيم فعاليات تقنية مع GDSC أسوان (2020–2021) وتنسيق الأنشطة الطلابية والتواصل مع UCCD أسوان (2020–2022).',
     },
   },
   {
     step: '03',
     title: {
-      en: 'THE RIGOR',
-      ar: 'التدريب المكثف',
+      en: '2023 – Present',
+      ar: '2023 – حتى الآن',
     },
     subtitle: {
-      en: 'ITI — Front-End & Cross-Platform Track',
-      ar: 'معهد تكنولوجيا المعلومات (ITI) — مسار الواجهات والتطبيقات',
+      en: 'Administrator & Inventory Accountant — El Batal Store',
+      ar: 'مسؤولة إدارية ومحاسبة مخزون — متجر البطل',
     },
     description: {
-      en: 'Intensive immersion in modern web engineering standards, semantic structures, responsive architectures, and cross-platform front-end practices.',
-      ar: 'رحلة تعلّم مكثفة وعميقة في معايير هندسة الويب الحديثة، بناء الواجهات التفاعلية، وهندسة البرمجيات متعددة المنصات.',
+      en: 'Managed website operations, orders, and inventory records in Luxor. Automated a recurring task with Excel VBA, reducing it from roughly 3 hours to around 10 minutes.',
+      ar: 'إدارة عمليات الموقع والطلبات والمخزون في الأقصر، وأتمتة مهمة متكررة باستخدام Excel VBA وتقليص وقتها من حوالي 3 ساعات إلى قرابة 10 دقائق.',
     },
   },
   {
     step: '04',
     title: {
-      en: 'CMS ARCHITECTURE',
-      ar: 'أنظمة إدارة المحتوى',
+      en: 'Dec 2024 – Mar 2025',
+      ar: 'ديسمبر 2024 – مارس 2025',
     },
     subtitle: {
-      en: 'WordPress Development',
-      ar: 'تطوير مواقع ووردبريس المخصصة',
+      en: 'ITI Aswan — Software Fundamentals Track',
+      ar: 'معهد ITI أسوان — مسار أساسيات البرمجيات',
     },
     description: {
-      en: 'Crafting bespoke themes, Gutenberg blocks, and WooCommerce platforms that give businesses autonomous control without technical friction.',
-      ar: 'بناء قوالب مخصصة، كتل Gutenberg برمجية، ومتاجر WooCommerce تمنح أصحاب الأعمال استقلالية تامة في إدارة محتواهم بسلاسة.',
+      en: 'Intensive Code Camp covering software engineering fundamentals, data structures, algorithms, databases, and OOP concepts.',
+      ar: 'معسكر مكثّف شمل أساسيات هندسة البرمجيات وهياكل البيانات والخوارزميات وقواعد البيانات ومفاهيم OOP.',
     },
   },
   {
     step: '05',
     title: {
-      en: 'FULL STACK MASTERY',
-      ar: 'تطوير الويب المتكامل',
+      en: 'Apr 2025 – Jul 2025',
+      ar: 'أبريل 2025 – يوليو 2025',
     },
     subtitle: {
-      en: 'MERN Stack Development',
-      ar: 'تطوير التطبيقات بـ MERN Stack',
+      en: 'ITI Aswan — Frontend & Cross-Platform Track',
+      ar: 'معهد ITI أسوان — مسار الواجهات والتطبيقات',
     },
     description: {
-      en: 'Engineering scalable full-stack web applications using React, TypeScript, Node.js, Express, and MongoDB, bridging rich frontend UX with robust backends.',
-      ar: 'هندسة تطبيقات الويب الكاملة باستخدام React و Node.js و Express و MongoDB، مع الربط المتين بين واجهات الاستخدام وقواعد البيانات.',
+      en: 'Intensive Code Camp focused on frontend and cross-platform development with practical projects using React.js and modern JavaScript.',
+      ar: 'معسكر مكثّف ركّز على تطوير الواجهات الأمامية والتطبيقات متعددة المنصات مع مشاريع عملية بـ React.js وJavaScript الحديثة.',
     },
   },
   {
     step: '06',
     title: {
-      en: 'THE PURPOSE',
-      ar: 'صناعة الأثر',
+      en: 'Freelance',
+      ar: 'عمل حر',
     },
     subtitle: {
-      en: 'Building Real-World Projects',
-      ar: 'بناء مشاريع وحلول حقيقية',
+      en: 'MERN Stack & WordPress Projects',
+      ar: 'مشاريع MERN Stack وWordPress',
     },
     description: {
-      en: 'Applying both accounting rigor and full-stack development to build functional booking platforms, management systems, and high-impact digital experiences.',
-      ar: 'دمج دقة التفكير المحاسبي مع قوة التطوير البرمجي لبناء منصات حجوزات وأنظمة إدارة وتجارب رقمية تحقق أهداف أصحابها.',
+      en: 'Building full-stack web apps, RESTful APIs, JWT/RBAC authentication, MongoDB schemas, and Socket.io features alongside WordPress websites.',
+      ar: 'تطوير تطبيقات ويب كاملة وواجهات RESTful APIs وتوثيق JWT/RBAC وقواعد بيانات MongoDB وميزات Socket.io بجانب مواقع WordPress.',
     },
   },
 ];

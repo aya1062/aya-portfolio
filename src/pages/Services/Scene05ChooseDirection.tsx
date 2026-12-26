@@ -58,13 +58,13 @@ export const Scene05ChooseDirection: React.FC<Scene05Props> = ({ isRtl, currentL
             )}
           >
             <div>
-              <div className={cn('flex items-center gap-3 mb-6', isRtl && 'flex-row-reverse')}>
+              <div className="flex items-center gap-3 mb-6">
                 <div className="w-12 h-12 rounded-2xl bg-brand-emerald/15 border border-brand-emerald/40 flex items-center justify-center text-brand-emerald">
                   <Layout className="w-6 h-6" />
                 </div>
                 <div>
                   <span className="font-mono text-xs text-brand-emerald uppercase tracking-wider block font-semibold">
-                    PATH 01
+                    {isRtl ? 'المسار الأول' : 'PATH 01'}
                   </span>
                   <h3 className="text-2xl font-bold text-brand-text">
                     {isRtl ? 'مشاريع ووردبريس' : 'WordPress Projects'}
@@ -108,13 +108,13 @@ export const Scene05ChooseDirection: React.FC<Scene05Props> = ({ isRtl, currentL
             )}
           >
             <div>
-              <div className={cn('flex items-center gap-3 mb-6', isRtl && 'flex-row-reverse')}>
+              <div className="flex items-center gap-3 mb-6">
                 <div className="w-12 h-12 rounded-2xl bg-brand-cyan/15 border border-brand-cyan/40 flex items-center justify-center text-brand-cyan">
                   <Code className="w-6 h-6" />
                 </div>
                 <div>
                   <span className="font-mono text-xs text-brand-cyan uppercase tracking-wider block font-semibold">
-                    PATH 02
+                    {isRtl ? 'المسار الثاني' : 'PATH 02'}
                   </span>
                   <h3 className="text-2xl font-bold text-brand-text">
                     {isRtl ? 'مشاريع التطوير المخصص (MERN)' : 'Custom Web Projects'}

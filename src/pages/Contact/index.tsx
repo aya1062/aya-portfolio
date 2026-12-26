@@ -3,21 +3,31 @@ import { Container } from '../../components/ui/Container';
 import { Badge } from '../../components/ui/Badge';
 import { Button } from '../../components/ui/Button';
 import { useLanguage } from '../../hooks/useLanguage';
-import { Send, CheckCircle2, Mail, Clock, MessageSquare } from 'lucide-react';
+import { profile } from '../../data/profile';
+import { Send, Check, Copy, Mail, Phone, MapPin, Languages, Info } from 'lucide-react';
 import { cn } from '../../lib/utils';
 
 export const ContactPage: React.FC = () => {
-  const { isRtl } = useLanguage();
+  const { currentLang, isRtl } = useLanguage();
 
   const [formData, setFormData] = useState({
     name: '',
     email: '',
-    projectType: 'wordpress',
+    projectType: 'mern',
     details: '',
   });
 
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [isSubmitted, setIsSubmitted] = useState<boolean>(false);
+  const [mailtoReady, setMailtoReady] = useState<boolean>(false);
+  const [copiedEmail, setCopiedEmail] = useState<boolean>(false);
+
+  const projectTypeLabels: Record<string, { en: string; ar: string }> = {
+    mern: { en: 'Custom Web Application (MERN Stack)', ar: 'تطبيق ويب مخصص (MERN Stack)' },
+    wordpress: { en: 'WordPress Website', ar: 'موقع WordPress' },
+    backend: { en: 'Backend / REST API Development', ar: 'تطوير Backend أو REST APIs' },
+    role: { en: 'Job Opportunity / Freelance Collaboration', ar: 'فرصة عمل أو تعاون حر' },
+    other: { en: 'General Inquiry', ar: 'استفسار عام' },
+  };
 
   const validate = () => {
     const errs: Record<string, string> = {};
@@ -39,15 +49,33 @@ export const ContactPage: React.FC = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
-    setIsSubmitted(true);
+
+    const subject = encodeURIComponent(
+      `Portfolio Inquiry — ${projectTypeLabels[formData.projectType][currentLang]} (${formData.name})`
+    );
+    const body = encodeURIComponent(
+      `Name: ${formData.name}\nEmail: ${formData.email}\nTopic: ${projectTypeLabels[formData.projectType].en}\n\nMessage:\n${formData.details}`
+    );
+
+    window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
+    setMailtoReady(true);
+  };
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(profile.email);
+      setCopiedEmail(true);
+      setTimeout(() => setCopiedEmail(false), 2000);
+    } catch {
+      setCopiedEmail(false);
+    }
   };
 
   return (
     <div className="py-20 min-h-[85vh]">
       <Container size="lg">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-          
-          {/* Header & Direct Personal Context */}
+          {/* Header & Direct Personal Contact Info */}
           <div className={cn('lg:col-span-5 space-y-6', isRtl ? 'text-right' : 'text-left')}>
             <Badge variant="cyan" dot>
               {isRtl ? 'تواصل معي' : 'GET IN TOUCH'}
@@ -58,46 +86,97 @@ export const ContactPage: React.FC = () => {
                 <>
                   خلّينا نتكلم
                   <br />
-                  <span className="text-brand-cyan">عن فكرة مشروعك.</span>
+                  <span className="text-brand-cyan">عن مشروعك أو فرصتك.</span>
                 </>
               ) : (
                 <>
                   Let's talk about
                   <br />
-                  <span className="text-brand-cyan">your next project.</span>
+                  <span className="text-brand-cyan">your project or role.</span>
                 </>
               )}
             </h1>
 
             <p className="text-base text-brand-muted leading-relaxed">
               {isRtl
-                ? 'سواء كنت بحاجة لموقع ووردبريس مخصص، أو تطبيق ويب مبني بتقنيات MERN، أو ترغب في مناقشة فرصة عمل أو استشارة تقنية، يسعدني تواصلك معي وسأرد عليك في أقرب وقت.'
-                : 'Whether you need a custom WordPress site, a tailored MERN application, or want to discuss a potential project or role, feel free to reach out. I will respond to you directly.'}
+                ? 'سواء عندك مشروع تطبيق ويب أو موقع WordPress، أو بتدور على مطورة MERN Stack للانضمام لفريقك، تقدر تتواصل معايا مباشرة بالإيميل أو الموبايل.'
+                : "Whether you're planning a web application, a WordPress website, or hiring a Junior MERN Stack Developer, feel free to reach out directly by email or phone."}
             </p>
 
-            <div className="pt-6 space-y-3.5 text-xs font-mono text-brand-muted border-t border-brand-border/40">
-              <div className={cn('flex items-center gap-2.5 text-brand-text/90', isRtl && 'flex-row-reverse')}>
-                <Clock className="h-4 w-4 text-brand-cyan shrink-0" />
-                <span>{isRtl ? 'رد مباشر خلال 24 إلى 48 ساعة' : 'Direct response within 24–48 hours'}</span>
+            {/* Real Verified Contact Cards */}
+            <div className="space-y-3 pt-4 border-t border-brand-border/40">
+              <div className="flex items-center justify-between gap-3 rounded-xl border border-brand-border/60 bg-brand-surface/60 px-4 py-3">
+                <a
+                  href={`mailto:${profile.email}`}
+                  className="flex items-center gap-3 min-w-0 text-sm text-brand-text hover:text-brand-cyan transition-colors"
+                >
+                  <Mail className="h-4 w-4 text-brand-cyan shrink-0" />
+                  <span dir="ltr" className="font-mono text-xs sm:text-sm truncate">
+                    {profile.email}
+                  </span>
+                </a>
+                <button
+                  type="button"
+                  onClick={handleCopyEmail}
+                  className="shrink-0 inline-flex items-center gap-1 rounded-md border border-brand-border/60 bg-brand-surface-elevated/80 px-2.5 py-1 text-[11px] font-mono text-brand-muted hover:text-brand-cyan hover:border-brand-cyan/40 transition-colors"
+                  aria-label={isRtl ? 'نسخ البريد الإلكتروني' : 'Copy email address'}
+                >
+                  {copiedEmail ? (
+                    <>
+                      <Check className="h-3 w-3 text-brand-emerald" />
+                      <span className="text-brand-emerald">{isRtl ? 'تم النسخ' : 'Copied'}</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-3 w-3" />
+                      <span>{isRtl ? 'نسخ' : 'Copy'}</span>
+                    </>
+                  )}
+                </button>
               </div>
-              <div className={cn('flex items-center gap-2.5 text-brand-text/90', isRtl && 'flex-row-reverse')}>
-                <MessageSquare className="h-4 w-4 text-brand-emerald shrink-0" />
-                <span>{isRtl ? 'نقاش واضح بدون التزامات مبدئية' : 'No-pressure initial consultation'}</span>
+
+              <a
+                href={`tel:${profile.phoneHref}`}
+                className="flex items-center gap-3 rounded-xl border border-brand-border/60 bg-brand-surface/60 px-4 py-3 text-sm text-brand-text hover:text-brand-emerald hover:border-brand-emerald/40 transition-colors"
+              >
+                <Phone className="h-4 w-4 text-brand-emerald shrink-0" />
+                <span dir="ltr" className="font-mono text-xs sm:text-sm">
+                  {profile.phone}
+                </span>
+              </a>
+
+              <div className="flex items-center gap-3 rounded-xl border border-brand-border/40 bg-brand-surface/40 px-4 py-3 text-sm text-brand-muted">
+                <MapPin className="h-4 w-4 text-brand-blue shrink-0" />
+                <span>{profile.location[currentLang]}</span>
               </div>
-              <div className={cn('flex items-center gap-2.5 text-brand-text/90', isRtl && 'flex-row-reverse')}>
-                <Mail className="h-4 w-4 text-brand-blue shrink-0" />
-                <span>{isRtl ? 'تواصل شخصي ومباشر معي' : 'Direct communication with me'}</span>
+
+              <div className="flex items-center gap-3 rounded-xl border border-brand-border/40 bg-brand-surface/40 px-4 py-3 text-xs font-mono text-brand-muted">
+                <Languages className="h-4 w-4 text-brand-cyan shrink-0" />
+                <span>
+                  {profile.languages
+                    .map((l) => `${l.name[currentLang]} (${l.level[currentLang]})`)
+                    .join(' • ')}
+                </span>
               </div>
             </div>
           </div>
 
-          {/* Form Card */}
+          {/* Form Card — Honest mailto handoff (no fake backend confirmation) */}
           <div className="lg:col-span-7">
             <form
               onSubmit={handleSubmit}
               noValidate
               className="rounded-2xl border border-brand-border bg-brand-surface/80 p-6 sm:p-10 backdrop-blur-xl space-y-5 shadow-2xl shadow-black/40"
             >
+              <div className="flex items-start gap-2.5 rounded-lg border border-brand-cyan/30 bg-brand-cyan/5 p-3 text-xs text-brand-muted">
+                <Info className="h-4 w-4 text-brand-cyan shrink-0 mt-0.5" />
+                <span>
+                  {isRtl
+                    ? 'عند الضغط على إرسال، سيتم تجهيز الرسالة وفتح تطبيق البريد الإلكتروني لديك للإرسال المباشر إلى بريدي.'
+                    : 'Submitting opens your email client pre-filled with your message so you can send it directly to my inbox.'}
+                </span>
+              </div>
+
               {/* Name */}
               <div>
                 <label className="block text-xs font-mono uppercase tracking-wider text-brand-text mb-2">
@@ -123,6 +202,7 @@ export const ContactPage: React.FC = () => {
                 </label>
                 <input
                   type="email"
+                  dir="ltr"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                   placeholder="name@example.com"
@@ -137,25 +217,25 @@ export const ContactPage: React.FC = () => {
               {/* Project Type */}
               <div>
                 <label className="block text-xs font-mono uppercase tracking-wider text-brand-text mb-2">
-                  {isRtl ? 'المجال أو نوع المطلوب' : 'What are you looking for?'}
+                  {isRtl ? 'الموضوع أو نوع المطلوب' : 'What are you reaching out about?'}
                 </label>
                 <select
                   value={formData.projectType}
                   onChange={(e) => setFormData({ ...formData, projectType: e.target.value })}
                   className="w-full rounded-lg border border-brand-border bg-brand-surface-elevated/70 px-4 py-3 text-sm text-brand-text focus:outline-none focus:border-brand-cyan"
                 >
-                  <option value="wordpress">{isRtl ? 'موقع ووردبريس أو متجر إلكتروني' : 'WordPress Website or WooCommerce Store'}</option>
-                  <option value="mern">{isRtl ? 'تطبيق ويب مخصص (MERN Stack)' : 'Custom Web Application (MERN Stack)'}</option>
-                  <option value="maintenance">{isRtl ? 'تحديث موقع حالي أو تحسين السرعة' : 'Website Redesign or Speed Optimization'}</option>
-                  <option value="role">{isRtl ? 'فرصة عمل أو تعاون مستقل' : 'Job Opportunity or Collaboration'}</option>
-                  <option value="other">{isRtl ? 'استشارة أو استفسار عام' : 'Consultation or General Inquiry'}</option>
+                  {Object.entries(projectTypeLabels).map(([key, label]) => (
+                    <option key={key} value={key}>
+                      {label[currentLang]}
+                    </option>
+                  ))}
                 </select>
               </div>
 
               {/* Project Details */}
               <div>
                 <label className="block text-xs font-mono uppercase tracking-wider text-brand-text mb-2">
-                  {isRtl ? 'اكتب لي نبذة عن المشروع أو المطلوب *' : 'Tell me a bit about what you need *'}
+                  {isRtl ? 'اكتب لي نبذة عن الرسالة *' : 'Message Details *'}
                 </label>
                 <textarea
                   rows={4}
@@ -163,8 +243,8 @@ export const ContactPage: React.FC = () => {
                   onChange={(e) => setFormData({ ...formData, details: e.target.value })}
                   placeholder={
                     isRtl
-                      ? 'ما هي فكرتك، ما الخدمات المطلوبة، وأي تفاصيل ترغب في مشاركتها...'
-                      : 'Tell me about the goals, ideas, and requirements of what you want to build...'
+                      ? 'اكتب تفاصيل المشروع أو فرصة العمل وأي معلومات تحب تشاركها...'
+                      : 'Share details about your project, timeline, or role...'
                   }
                   className={cn(
                     'w-full rounded-lg border bg-brand-surface-elevated/70 px-4 py-3 text-sm text-brand-text placeholder-brand-muted/40 transition-colors focus:outline-none focus:ring-1 focus:ring-brand-cyan',
@@ -184,26 +264,34 @@ export const ContactPage: React.FC = () => {
                   icon={<Send className={cn('h-4 w-4', isRtl && 'rotate-180')} />}
                   iconPosition={isRtl ? 'left' : 'right'}
                 >
-                  {isRtl ? 'إرسال الرسالة' : 'Send Message'}
+                  {isRtl ? 'تجهيز الرسالة في البريد الإلكتروني' : 'Open in Email Client'}
                 </Button>
               </div>
 
-              {/* Clear Submission State */}
-              {isSubmitted && (
-                <div className="p-4 rounded-xl border border-brand-emerald/40 bg-brand-emerald/10 text-xs font-mono text-brand-text space-y-1">
-                  <div className="flex items-center gap-2 text-brand-emerald font-semibold">
-                    <CheckCircle2 className="h-4 w-4" />
-                    <span>
-                      {isRtl
-                        ? 'شكراً لتواصلك! تم استلام رسالتك وسأرد عليك قريباً.'
-                        : 'Thank you for reaching out! Your message was received and I will reply soon.'}
-                    </span>
-                  </div>
+              {/* Honest mailto notice */}
+              {mailtoReady && (
+                <div className="p-4 rounded-xl border border-brand-cyan/40 bg-brand-cyan/10 text-xs text-brand-text space-y-1">
+                  <p className="font-semibold text-brand-cyan">
+                    {isRtl
+                      ? 'تم تجهيز رسالتك لإرسالها عبر تطبيق البريد.'
+                      : 'Your message draft has been opened in your email app.'}
+                  </p>
+                  <p className="text-brand-muted leading-relaxed">
+                    {isRtl
+                      ? `لو لم يُفتح التطبيق تلقائياً، يمكنك نسخ بريدي وإرسال الرسالة مباشرة: `
+                      : `If your email app did not open automatically, you can email me directly at: `}
+                    <a
+                      href={`mailto:${profile.email}`}
+                      dir="ltr"
+                      className="text-brand-cyan underline font-mono"
+                    >
+                      {profile.email}
+                    </a>
+                  </p>
                 </div>
               )}
             </form>
           </div>
-
         </div>
       </Container>
     </div>

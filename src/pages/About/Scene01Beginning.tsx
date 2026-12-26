@@ -239,7 +239,7 @@ export const Scene01Beginning: React.FC<Scene01Props> = ({ isRtl }) => {
           {/* Copy section */}
           <div className={cn('order-1 space-y-6', isRtl ? 'lg:order-1 text-right' : 'lg:order-2 text-left')}>
             {/* Scene badge */}
-            <div className={cn('flex items-center gap-3', isRtl ? 'justify-end flex-row-reverse' : '')}>
+            <div className="flex items-center gap-3">
               <span className="font-mono text-xs text-brand-cyan font-bold tracking-[0.2em] uppercase">01</span>
               <span className="w-8 h-px bg-brand-cyan/40" />
               <span className="font-mono text-xs text-brand-muted uppercase tracking-widest">
@@ -271,11 +271,10 @@ export const Scene01Beginning: React.FC<Scene01Props> = ({ isRtl }) => {
             <p
               ref={bodyRef}
               className="text-brand-muted text-base sm:text-lg leading-relaxed max-w-lg"
-              style={{ direction: isRtl ? 'rtl' : 'ltr' }}
             >
               {isRtl
-                ? 'بدأت رحلتي مع المحاسبة، وهناك تعلّمت أن أنظر لما وراء الأرقام، وأفهم كيف تسير الأعمال، وأبحث عن الوضوح وسط التفاصيل.'
-                : 'My journey began in accounting, where I learned to look beyond numbers, understand how businesses work, and find clarity in complex details.'}
+                ? 'درست إدارة الأعمال في جامعة أسوان (2018–2022، تقدير جيد جداً)، وأعمل كمسؤولة إدارية ومحاسبة مخزون منذ 2023. هناك تعلّمت تنظيم البيانات بدقة وأتمتة المهام — ومنها مهمة يومية قلّصت وقتها من حوالي 3 ساعات إلى قرابة 10 دقائق باستخدام Excel وVBA.'
+                : 'I studied Business Administration at Aswan University (2018–2022, Very Good) and have worked as an administrator and inventory accountant since 2023. Using Excel formulas and VBA, I automated a recurring workflow from roughly 3 hours down to about 10 minutes.'}
             </p>
 
             {/* Structured pillars from accounting */}

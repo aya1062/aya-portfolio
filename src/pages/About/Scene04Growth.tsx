@@ -25,75 +25,75 @@ interface Milestone {
 const milestones: Milestone[] = [
   {
     id: 1,
-    labelEn: 'Accounting & Business Foundations',
-    labelAr: 'المحاسبة وأساسيات الأعمال',
-    descEn: 'Structured thinking, attention to detail, and deep understanding of financial workflows and how businesses operate.',
-    descAr: 'التفكير المنظّم، والانتباه الدقيق للتفاصيل، وفهم عميق للتدفقات المالية وكيفية إدارة الأعمال.',
+    labelEn: 'B.Sc. Business Administration — Aswan University',
+    labelAr: 'بكالوريوس إدارة الأعمال — جامعة أسوان',
+    descEn: 'Faculty of Commerce (2018–2022), Grade: Very Good. Built a solid foundation in structured thinking, accounting, and how businesses operate.',
+    descAr: 'كلية التجارة (2018–2022)، تقدير جيد جداً. أساس قوي في التفكير المنظم والمحاسبة وفهم كيفية سير الأعمال.',
     icon: '∑',
     color: 'cyan',
-    tagEn: 'Foundation',
-    tagAr: 'الأساس',
-    skills: ['Analytical Logic', 'Financial Data', 'Precision', 'Business Workflows'],
+    tagEn: '2018 – 2022',
+    tagAr: '2018 – 2022',
+    skills: ['Business Administration', 'Accounting', 'Very Good', 'Analytical Thinking'],
   },
   {
     id: 2,
-    labelEn: 'Discovering Programming',
-    labelAr: 'اكتشاف البرمجة',
-    descEn: 'Found a creative outlet that naturally matched my analytical nature — transforming abstract logic into tangible tools.',
-    descAr: 'وجدت المساحة التي يلتقي فيها التفكير المنطقي بالإبداع — وتحويل المنطق المجرد إلى حلول ملموسة.',
-    icon: '</>',
+    labelEn: 'Community & Tech Volunteering — GDSC & UCCD',
+    labelAr: 'العمل التطوعي — GDSC وUCCD أسوان',
+    descEn: 'Volunteered with GDSC Aswan (2020–2021) organizing tech events, and with UCCD Aswan (2020–2022) coordinating student activities and communication.',
+    descAr: 'متطوعة في نادي مطوري Google (GDSC أسوان، 2020–2021) لتنظيم فعاليات تقنية، وفي المركز الجامعي للتطوير المهني (UCCD أسوان، 2020–2022).',
+    icon: '◈',
     color: 'blue',
-    tagEn: 'The Spark',
-    tagAr: 'الشرارة',
-    skills: ['Algorithms', 'HTML / CSS', 'JavaScript Basics', 'Problem Solving'],
+    tagEn: '2020 – 2022',
+    tagAr: '2020 – 2022',
+    skills: ['GDSC Aswan', 'UCCD Aswan', 'Event Coordination', 'Communication'],
   },
   {
     id: 3,
-    labelEn: 'ITI — Front-End & Cross-Platform Track',
-    labelAr: 'ITI — مسار الفرونت إند والتطبيقات',
-    descEn: 'Intensive structured training in modern front-end engineering, software design patterns, and cross-platform architecture.',
-    descAr: 'تدريب مكثّف ومنظّم على تطوير الواجهات الأمامية الحديثة، وأنماط التصميم البرمجي، وهندسة التطبيقات.',
-    icon: '◈',
+    labelEn: 'Administrator & Inventory Accountant — El Batal Store',
+    labelAr: 'مسؤولة إدارية ومحاسبة مخزون — متجر البطل',
+    descEn: 'Luxor, Egypt (2023–Present). Managed website operations, orders, and inventory records. Built Excel VBA automation reducing a 3-hour recurring task to ~10 minutes.',
+    descAr: 'الأقصر، مصر (2023 – حتى الآن). إدارة عمليات الموقع والطلبات والمخزون، وأتمتة مهمة متكررة بـ Excel VBA من ~3 ساعات إلى ~10 دقائق.',
+    icon: 'fx',
     color: 'emerald',
-    tagEn: 'Intensive Training',
-    tagAr: 'التدريب الاحترافي',
-    skills: ['Modern JavaScript (ES6+)', 'TypeScript', 'Responsive Design', 'Git Workflows'],
+    tagEn: '2023 – Present',
+    tagAr: '2023 – حتى الآن',
+    skills: ['Excel VBA & Automation', 'Inventory Workflows', 'Website Ops', 'Reporting'],
   },
   {
     id: 4,
-    labelEn: 'WordPress Development',
-    labelAr: 'تطوير ووردبريس وحلول المحتوى',
-    descEn: 'Architected client-ready solutions, custom themes, and gained invaluable experience shipping real products for real users.',
-    descAr: 'بنيت مواقع احترافية وقوالب مخصصة للعملاء، واكتسبت خبرة عملية في تسليم مشاريع متكاملة لمستخدمين حقيقيين.',
-    icon: 'WP',
+    labelEn: 'ITI Aswan — Software Fundamentals Track',
+    labelAr: 'معهد ITI أسوان — مسار أساسيات البرمجيات',
+    descEn: 'Intensive Code Camp (Dec 2024 – Mar 2025). Studied software engineering fundamentals, data structures, algorithms, databases, and OOP concepts.',
+    descAr: 'معسكر مكثّف (ديسمبر 2024 – مارس 2025). دراسة أساسيات هندسة البرمجيات وهياكل البيانات والخوارزميات وقواعد البيانات وOOP.',
+    icon: '</>',
     color: 'cyan',
-    tagEn: 'Client Delivery',
-    tagAr: 'مشاريع العملاء',
-    skills: ['CMS Architecture', 'Custom Theming', 'Client Communication', 'SEO & Performance'],
+    tagEn: 'Dec 2024 – Mar 2025',
+    tagAr: 'ديسمبر 2024 – مارس 2025',
+    skills: ['Data Structures', 'Algorithms', 'Databases & SQL', 'OOP'],
   },
   {
     id: 5,
-    labelEn: 'MERN Stack Development',
-    labelAr: 'تطوير MERN Stack الكامل',
-    descEn: 'Full-stack engineering — database modeling, RESTful APIs, state orchestration, and reactive interfaces.',
-    descAr: 'هندسة الستاك الكامل — من نمذجة قواعد البيانات وواجهات REST البرمجية إلى إدارة الحالة والواجهات التفاعلية.',
-    icon: '⬡',
+    labelEn: 'ITI Aswan — Frontend & Cross-Platform Track',
+    labelAr: 'معهد ITI أسوان — مسار الواجهات والتطبيقات',
+    descEn: 'Intensive Code Camp (Apr 2025 – Jul 2025). Trained in frontend and cross-platform development, building practical projects with React.js and modern JavaScript.',
+    descAr: 'معسكر مكثّف (أبريل 2025 – يوليو 2025). التدريب العملي على تطوير الواجهات الأمامية والتطبيقات باستخدام React.js وJavaScript الحديثة.',
+    icon: '⚛',
     color: 'blue',
-    tagEn: 'Full-Stack',
-    tagAr: 'فول ستاك',
-    skills: ['React & Next.js', 'Node.js & Express', 'MongoDB & State', 'Tailwind CSS'],
+    tagEn: 'Apr 2025 – Jul 2025',
+    tagAr: 'أبريل 2025 – يوليو 2025',
+    skills: ['React.js', 'Next.js', 'TypeScript', 'Redux Toolkit'],
   },
   {
     id: 6,
-    labelEn: 'Building Real-World Projects',
-    labelAr: 'بناء منتجات ومشاريع حقيقية',
-    descEn: 'Synthesizing technical precision with business acumen to create purposeful, accessible, and high-impact digital experiences.',
-    descAr: 'دمج الدقة التقنية مع الفهم التجاري لبناء تجارب رقمية ذات أثر حقيقي وقيمة مستدامة للعميل والمستخدم.',
-    icon: '▲',
+    labelEn: 'Freelance MERN Stack & WordPress Projects',
+    labelAr: 'مشاريع العمل الحر — MERN Stack وWordPress',
+    descEn: 'Building full-stack web apps, RESTful APIs, JWT/RBAC auth, MongoDB schemas, and Socket.io features — including booking, recruitment, and survey systems.',
+    descAr: 'بناء تطبيقات ويب كاملة وواجهات RESTful APIs وتوثيق JWT/RBAC وقواعد بيانات MongoDB وميزات Socket.io الفورية بجانب مواقع WordPress.',
+    icon: '⬡',
     color: 'emerald',
-    tagEn: 'Today & Beyond',
-    tagAr: 'اليوم والمستقبل',
-    skills: ['Creative Engineering', 'Micro-Interactions', 'Scalable Architecture', 'GSAP Motion'],
+    tagEn: 'Freelance',
+    tagAr: 'عمل حر',
+    skills: ['Node.js & Express', 'MongoDB', 'JWT & RBAC', 'Socket.io'],
   },
 ];
 
@@ -234,11 +234,11 @@ export const Scene04Growth: React.FC<Scene04Props> = ({ isRtl }) => {
 
         {/* Section Header */}
         <div className={cn('mb-12 max-w-2xl', isRtl ? 'text-right ml-auto' : 'text-left')}>
-          <div className={cn('flex items-center gap-3 mb-4', isRtl ? 'justify-end flex-row-reverse' : '')}>
+          <div className="flex items-center gap-3 mb-4">
             <span className="font-mono text-xs text-brand-emerald font-bold tracking-[0.2em] uppercase">04</span>
             <span className="w-8 h-px bg-brand-emerald/40" />
             <span className="font-mono text-xs text-brand-muted uppercase tracking-widest">
-              {isRtl ? 'النمو والمسار' : 'The Growth'}
+              {isRtl ? 'المسار والخبرات' : 'My Path'}
             </span>
           </div>
 
@@ -275,10 +275,12 @@ export const Scene04Growth: React.FC<Scene04Props> = ({ isRtl }) => {
           >
             <div className="glass-panel rounded-2xl border border-brand-border/60 p-6 sm:p-8 shadow-xl relative overflow-hidden">
               {/* Header status */}
-              <div className={cn('flex items-center justify-between mb-6 pb-4 border-b border-brand-border/30', isRtl && 'flex-row-reverse')}>
+              <div className="flex items-center justify-between mb-6 pb-4 border-b border-brand-border/30">
                 <div className="flex items-center gap-2">
                   <span className="font-mono text-xs font-bold text-brand-cyan">
-                    STAGE {String(currentMilestone.id).padStart(2, '0')} / 06
+                    {isRtl
+                      ? `محطة ${String(currentMilestone.id).padStart(2, '0')} / 06`
+                      : `STAGE ${String(currentMilestone.id).padStart(2, '0')} / 06`}
                   </span>
                 </div>
                 <span className={cn('font-mono text-[11px] px-2.5 py-0.5 rounded-full border', activeColor.tag)}>
@@ -287,7 +289,7 @@ export const Scene04Growth: React.FC<Scene04Props> = ({ isRtl }) => {
               </div>
 
               {/* Active icon showcase */}
-              <div className={cn('flex items-center gap-4 mb-5', isRtl && 'flex-row-reverse')}>
+              <div className="flex items-center gap-4 mb-5">
                 <div
                   className={cn(
                     'w-16 h-16 rounded-2xl border-2 flex items-center justify-center font-mono text-xl font-bold transition-all duration-300',
@@ -376,7 +378,7 @@ export const Scene04Growth: React.FC<Scene04Props> = ({ isRtl }) => {
                     onClick={() => setActiveMilestone(i)}
                     className={cn(
                       `s4-card-${i} relative flex items-start gap-4 sm:gap-6 cursor-pointer group transition-all duration-300`,
-                      isRtl ? 'flex-row-reverse text-right pr-2 sm:pr-3' : 'pl-2 sm:pl-3 text-left'
+                      isRtl ? 'text-right pr-2 sm:pr-3' : 'pl-2 sm:pl-3 text-left'
                     )}
                   >
                     {/* Node indicator on the rail */}
@@ -400,7 +402,7 @@ export const Scene04Growth: React.FC<Scene04Props> = ({ isRtl }) => {
                           : 'border-brand-border/30 bg-brand-surface/30 hover:bg-brand-surface/60 hover:border-brand-border/60'
                       )}
                     >
-                      <div className={cn('flex items-center justify-between gap-2 mb-2', isRtl && 'flex-row-reverse')}>
+                      <div className="flex items-center justify-between gap-2 mb-2">
                         <span className="font-mono text-[11px] text-brand-muted">
                           0{m.id}
                         </span>

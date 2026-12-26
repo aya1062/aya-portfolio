@@ -59,10 +59,7 @@ export const AboutProgress: React.FC<AboutProgressProps> = ({ isRtl }) => {
           key={i}
           onClick={() => scrollToScene(sceneIds[i])}
           aria-label={`${isRtl ? 'مشهد' : 'Scene'} ${label}`}
-          className={cn(
-            'group relative flex items-center gap-2 transition-all duration-300',
-            isRtl ? 'flex-row-reverse' : 'flex-row'
-          )}
+          className="group relative flex items-center gap-2 transition-all duration-300"
         >
           {/* Tooltip label */}
           <span

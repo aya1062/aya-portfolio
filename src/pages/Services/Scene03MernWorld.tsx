@@ -23,55 +23,55 @@ interface MernCapability {
 const capabilities: MernCapability[] = [
   {
     id: 'booking',
-    titleEn: 'Booking & Hospitality Systems',
-    titleAr: 'أنظمة الحجوزات وإدارة الإقامة',
-    tagEn: 'Supported by Lamar Park Case Study',
-    tagAr: 'مستندة لواقع مشروع لامار بارك',
-    descEn: 'Full-cycle booking infrastructure featuring dynamic availability checks, room configuration models, reservation statuses, and automated price calculation.',
-    descAr: 'بنية متكاملة لإدارة الحجوزات، تشمل التحقق الفوري من توافر الوحدات، وإدارة حالات الحجز، وحساب الأسعار الديناميكية بدقة.',
-    frontend: 'React & Tailwind &bull; Interactive Date & Room Selectors',
-    backend: 'Express.js &bull; Availability Conflict & Price Middleware',
-    database: 'MongoDB &bull; Reservation & Room Collections with Date Indexing',
-    apiSample: 'POST /api/bookings/verify { roomId, dateRange, guests }',
+    titleEn: 'Hotel & Booking Systems',
+    titleAr: 'أنظمة الحجوزات الفندقية',
+    tagEn: 'Based on Hotel Booking System',
+    tagAr: 'مستند لمشروع نظام حجز الفنادق',
+    descEn: 'Full-stack booking workflows with secure reservation APIs, JWT authentication, room availability checks, and responsive management interfaces.',
+    descAr: 'نظام حجز متكامل يتضمن واجهات APIs آمنة، توثيق JWT، التحقق من توافر الغرف، وواجهات React متجاوبة للإدارة والمستخدمين.',
+    frontend: 'React.js • Responsive booking & management views',
+    backend: 'Node.js & Express.js • Secure reservation APIs & JWT',
+    database: 'MongoDB • Hotels, rooms & reservation collections',
+    apiSample: 'POST /api/bookings { roomId, checkIn, checkOut }',
   },
   {
     id: 'marketplace',
-    titleEn: 'Role-Based Service Marketplaces',
-    titleAr: 'منصات الخدمات متعددة المستخدمين',
-    tagEn: 'Supported by HIXA Case Study',
-    tagAr: 'مستندة لواقع مشروع هيكسا',
-    descEn: 'Multi-sided platforms coordinating client inquiries, engineering project milestones, role-specific views, and structured team communications.',
-    descAr: 'منصات تنظم تدفقات العمل بين أطراف متعددة، مع واجهات مخصصة لكل نوع مستخدم، ونظام تتبع للمراحل التنفيذية للمشاريع.',
-    frontend: 'React & TypeScript &bull; Role-Specific Portals (Client / Provider)',
-    backend: 'Node.js & Express &bull; Project State Orchestration & RBAC',
-    database: 'MongoDB &bull; Projects, Milestones & Message Threads',
-    apiSample: 'PATCH /api/projects/:id/milestones { status: "review" }',
+    titleEn: 'Role-Based Recruitment & Service Platforms',
+    titleAr: 'منصات التوظيف والخدمات متعددة الأدوار',
+    tagEn: 'Based on Engineering Recruitment Platform',
+    tagAr: 'مستند لمنصة توظيف المهندسين',
+    descEn: 'Platforms connecting project owners and engineers with JWT auth, role-based authorization, project posting, application management, and real-time chat via Socket.io.',
+    descAr: 'منصات تربط أصحاب المشاريع بالمهندسين، مع JWT وصلاحيات لكل دور، ونشر المشاريع وإدارة الطلبات، وتواصل فوري عبر Socket.io.',
+    frontend: 'React.js & Redux Toolkit • Role-based portals',
+    backend: 'Node.js, Express.js, JWT & Socket.io • RBAC & real-time',
+    database: 'MongoDB • Users, projects, applications & messages',
+    apiSample: 'POST /api/projects/:id/apply { proposal }',
   },
   {
-    id: 'dashboard',
-    titleEn: 'Custom Admin & Operations Dashboards',
-    titleAr: 'لوحات التحكم وإدارة العمليات',
-    tagEn: 'Production Operational Tooling',
-    tagAr: 'أدوات إدارة تشغيلية حقيقية',
-    descEn: 'Clean, data-dense internal control panels that allow business managers to monitor operations, manage records, and export reports without clutter.',
-    descAr: 'واجهات تحكم داخلية منظمة تمكّن أصحاب الأعمال من إدارة البيانات، وتحديث الحالات التشغيلية، ومتابعة الأنشطة بمرونة تامة.',
-    frontend: 'React & Tailwind &bull; Filterable Tables & Modals',
-    backend: 'Node.js &bull; Paginated REST API with JWT Auth',
-    database: 'MongoDB &bull; Aggregation Pipelines for Record Summaries',
-    apiSample: 'GET /api/admin/records?page=1&limit=25&status=active',
+    id: 'systems',
+    titleEn: 'Data & Operations Management Systems',
+    titleAr: 'أنظمة إدارة البيانات والعمليات',
+    tagEn: 'Based on Survey & Bus Systems',
+    tagAr: 'مستند لنظامي الاستبيانات والحافلات',
+    descEn: 'Backend-driven systems for structured data collection and operations — such as survey response management and route, station, bus, and scheduling logic.',
+    descAr: 'أنظمة لإدارة البيانات والعمليات التشغيلية، مثل جمع وتنظيم ردود الاستبيانات أو إدارة المسارات والمحطات والحافلات والجداول الزمنية.',
+    frontend: 'React.js • Structured forms & management screens',
+    backend: 'Node.js & Express.js • MVC modules & CRUD APIs',
+    database: 'MongoDB • Relational-style schemas & queries',
+    apiSample: 'POST /api/surveys/:id/responses { answers }',
   },
   {
     id: 'api',
-    titleEn: 'RESTful API & Backend Engineering',
-    titleAr: 'تطوير الواجهات البرمجية وقواعد البيانات',
-    tagEn: 'Scalable Architecture',
-    tagAr: 'بنية برمجية معيارية',
-    descEn: 'Strictly typed APIs with data validation, error handling middleware, JWT authentication, and optimized database indexing.',
-    descAr: 'بناء واجهات برمجية آمنة ومنظمة مع طبقات تحقق دقيقة من البيانات (Data Validation)، وتوثيق آمن، واستعلامات قواعد بيانات سريعة.',
-    frontend: 'Axios / Fetch &bull; Optimistic UI & Error Boundaries',
-    backend: 'Express.js &bull; Async Middleware & CORS Security',
-    database: 'MongoDB & Mongoose &bull; Schema Validation & Indexes',
-    apiSample: 'POST /api/auth/verify-session { token: "Bearer eyJhb..." }',
+    titleEn: 'RESTful API & Backend Development',
+    titleAr: 'تطوير RESTful APIs والـ Backend',
+    tagEn: 'Core Backend Focus',
+    tagAr: 'تركيزي الأساسي في الـ Backend',
+    descEn: 'Clean MVC-structured REST APIs with JWT authentication, middleware, input validation, centralized error handling, and documented endpoints tested in Postman.',
+    descAr: 'واجهات RESTful APIs منظمة بنمط MVC مع توثيق JWT وMiddleware والتحقق من البيانات ومعالجة الأخطاء واختبارها عبر Postman.',
+    frontend: 'API Integration • Axios / Fetch with clean error states',
+    backend: 'Node.js & Express.js • Middleware, JWT & Error Handling',
+    database: 'MongoDB / SQL • Structured schemas & CRUD operations',
+    apiSample: 'GET /api/auth/me  Authorization: Bearer <token>',
   },
 ];
 
@@ -106,7 +106,7 @@ export const Scene03MernWorld: React.FC<Scene03Props> = ({ isRtl }) => {
         
         {/* Section Header */}
         <div className={cn('mb-12 max-w-2xl', isRtl ? 'text-right ml-auto' : 'text-left')}>
-          <div className={cn('flex items-center gap-3 mb-4', isRtl ? 'justify-end flex-row-reverse' : '')}>
+          <div className="flex items-center gap-3 mb-4">
             <span className="font-mono text-xs text-brand-cyan font-bold tracking-[0.2em] uppercase">03</span>
             <span className="w-8 h-px bg-brand-cyan/40" />
             <span className="font-mono text-xs text-brand-muted uppercase tracking-widest">
@@ -289,7 +289,7 @@ export const Scene03MernWorld: React.FC<Scene03Props> = ({ isRtl }) => {
                   <ShieldCheck className="w-3.5 h-3.5" />
                   <span>{isRtl ? 'بنية محمية ومعزولة' : 'Encrypted & Validated'}</span>
                 </span>
-                <span>{isRtl ? 'أداء موثوق بدون تعقيد غير ضروري' : 'Zero Bloat &bull; Production Ready'}</span>
+                <span>{isRtl ? 'أداء موثوق بدون تعقيد غير ضروري' : 'Clean Code • Tested in Postman'}</span>
               </div>
 
             </div>

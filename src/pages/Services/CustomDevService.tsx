@@ -36,19 +36,19 @@ export const CustomDevServicePage: React.FC = () => {
 
             <p className="text-base sm:text-lg text-brand-muted max-w-2xl leading-relaxed">
               {isRtl
-                ? 'أنظمة متكاملة تُبنى وفق متطلبات مشروعك الخاصة: لوحات تحكم تفاعلية، منصات حجوزات وإدارة، وتطبيقات MERN Stack قوية وقابلة للتوسع. التجربة التفاعلية الكاملة من الفكرة للواجهة ستُبنى في مرحلتها القادمة.'
-                : 'Tailored web applications built around your business processes: interactive dashboards, booking portals, and scalable MERN platforms. The transformation sequence from concept to functional app will launch in its upcoming phase.'}
+                ? 'تطوير تطبيقات ويب كاملة باستخدام MERN Stack مع تركيز قوي على الـ Backend وتصميم RESTful APIs، التوثيق بـ JWT والصلاحيات (RBAC)، وقواعد بيانات MongoDB، والميزات الفورية باستخدام Socket.io.'
+                : 'Full-stack MERN web applications with a strong backend focus: RESTful API design, JWT authentication, role-based authorization, MongoDB schemas, and real-time features with Socket.io.'}
             </p>
 
             <div className="flex flex-wrap gap-2 pt-2">
               <span className="rounded bg-brand-surface-elevated px-3 py-1 font-mono text-xs text-brand-cyan border border-brand-cyan/30">
-                React & TypeScript
+                React, Next.js & TypeScript
               </span>
               <span className="rounded bg-brand-surface-elevated px-3 py-1 font-mono text-xs text-brand-blue border border-brand-blue/30">
-                Node.js & Express APIs
+                Node.js, Express, JWT & Socket.io
               </span>
               <span className="rounded bg-brand-surface-elevated px-3 py-1 font-mono text-xs text-brand-emerald border border-brand-emerald/30">
-                MongoDB & PostgreSQL
+                MongoDB, Firebase & SQL
               </span>
             </div>
 

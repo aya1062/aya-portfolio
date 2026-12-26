@@ -160,13 +160,16 @@ export const HeroSection: React.FC = () => {
             {/* Specialized Capabilities Badges */}
             <div className="hero-stagger-item flex flex-wrap items-center gap-2 pt-1">
               <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
-                {isRtl ? 'تطبيقات MERN' : 'MERN Stack'}
+                Node.js & Express
               </span>
               <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
-                {isRtl ? 'مواقع ووردبريس' : 'WordPress Development'}
+                React & TypeScript
               </span>
               <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
-                {isRtl ? 'دقة تحليلية' : 'Analytical Thinking'}
+                MongoDB & Socket.io
+              </span>
+              <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
+                {isRtl ? 'WordPress' : 'WordPress'}
               </span>
             </div>
 
