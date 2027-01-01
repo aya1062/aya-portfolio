@@ -28,22 +28,22 @@ export const Scene05ChooseDirection: React.FC<Scene05Props> = ({ isRtl, currentL
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-text leading-tight">
             {isRtl ? (
               <>
-                جاهز تشوف المشاريع؟
+                هل ترغب في الاطلاع على أعمالي؟
                 <br />
-                <span className="text-brand-cyan">اختر المسار الأنسب لطبيعة فكرتك.</span>
+                <span className="text-brand-cyan">اختر القسم الذي تود البدء به.</span>
               </>
             ) : (
               <>
-                Ready to see the work?
+                Want to see my work?
                 <br />
-                <span className="text-brand-cyan">Choose the path that fits your vision.</span>
+                <span className="text-brand-cyan">Choose a section to explore.</span>
               </>
             )}
           </h2>
           <p className="text-brand-muted text-base">
             {isRtl
-              ? 'تصفح المشاريع التي قمت بتطويرها واكتشف كيفية عملها على أرض الواقع.'
-              : "Explore the projects I've built and see how they work in practice."}
+              ? 'استعرض المشاريع المتاحة في معرض أعمالي وتعرّف على دوري في كل مشروع.'
+              : 'Look at the projects currently in my portfolio and my role in each one.'}
           </p>
         </div>
 
@@ -74,12 +74,12 @@ export const Scene05ChooseDirection: React.FC<Scene05Props> = ({ isRtl, currentL
 
               <p className="text-brand-muted text-sm sm:text-base leading-relaxed mb-6">
                 {isRtl
-                  ? 'سأضيف مشاريع WordPress الخاصة بي هنا لاحقاً مع صور وتفاصيل كل مشروع.'
-                  : 'I will add my WordPress projects here later with real screenshots and details.'}
+                  ? 'استعرض مشاريع WordPress التي نفذتها أو شاركت في تطويرها باستخدام Elementor، مثل منصة ReD Global وشاليهات مرافي.'
+                  : 'Explore the WordPress websites I built or collaborated on using Elementor, including ReD Global Platform and Marafee Chalets.'}
               </p>
 
               <div className="flex flex-wrap gap-2 mb-8">
-                {['WordPress', isRtl ? 'ستُضاف لاحقاً' : 'Coming Later'].map((tag, i) => (
+                {['WordPress', 'Elementor', isRtl ? 'مشروعان متاحان' : '2 Live Projects'].map((tag, i) => (
                   <span key={i} className="text-xs font-mono px-2.5 py-1 rounded bg-brand-surface border border-brand-border/40 text-brand-text/90">
                     {tag}
                   </span>
@@ -95,7 +95,7 @@ export const Scene05ChooseDirection: React.FC<Scene05Props> = ({ isRtl, currentL
                 icon={<ArrowUpRight className={cn('h-5 w-5', isRtl && 'rotate-[-90deg]')} />}
                 iconPosition={isRtl ? 'left' : 'right'}
               >
-                {isRtl ? 'عرض قسم WordPress' : 'Go to WordPress Section'}
+                {isRtl ? 'استعراض مشاريع WordPress' : 'Explore WordPress Projects'}
               </Button>
             </Link>
           </div>

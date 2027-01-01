@@ -136,22 +136,25 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
           </h2>
           <p className="text-brand-muted text-base mt-3 leading-relaxed">
             {isRtl
-              ? 'أعمل على إنشاء وتحديث مواقع WordPress بحيث تكون واضحة وسهلة الإدارة. الرسومات بالأسفل هي تخطيطات توضيحية فقط — وسأضيف مشاريع WordPress الفعلية الخاصة بي لاحقاً.'
-              : 'I work on building and updating WordPress sites that are clear and easy to manage. The visuals below are illustrative layouts only — I will add my real WordPress projects later.'}
+              ? 'أطوّر مواقع WordPress باستخدام Elementor بشكل منظم وواضح، ما بين المواقع التعريفية والمنصات متعددة الأقسام. الرسومات بالأسفل هي تخطيطات توضيحية، ويمكنك الاطلاع على مشاريع WordPress الفعلية في صفحة المشاريع.'
+              : 'I build WordPress websites with Elementor for informational and multi-section platforms. The visuals below are illustrative layouts, and you can view my real WordPress projects on the Portfolio page.'}
           </p>
         </div>
 
         {/* Category Navigation Pills */}
-        <div className={cn('flex flex-wrap gap-2.5 mb-10 pb-4 border-b border-brand-border/30', isRtl && 'justify-end')}>
+        <div className="flex flex-wrap gap-2.5 mb-10 pb-4 border-b border-brand-border/30">
           {wpCategories.map((cat) => {
             const isActive = cat.id === activeCategory;
             const CatIcon = cat.icon;
             return (
               <button
                 key={cat.id}
+                type="button"
+                aria-pressed={isActive}
                 onClick={() => setActiveCategory(cat.id)}
                 className={cn(
                   'flex items-center gap-2 px-4 py-2.5 rounded-full border text-xs font-mono transition-all duration-300',
+                  'focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-emerald',
                   isActive
                     ? 'border-brand-emerald bg-brand-emerald/15 text-brand-emerald font-semibold shadow-[0_0_15px_rgba(52,211,153,0.2)]'
                     : 'border-brand-border/50 bg-brand-surface/40 text-brand-muted hover:border-brand-emerald/40 hover:text-brand-text'
@@ -283,15 +286,15 @@ export const Scene02WordPressWorld: React.FC<Scene02Props> = ({ isRtl }) => {
                     </div>
                     {/* Booking Bar Mockup */}
                     <div className="p-3 rounded-lg border border-brand-emerald/40 bg-brand-emerald/5 grid grid-cols-4 gap-2 items-center text-center font-mono text-[9px]">
-                      <div className="border-r border-brand-border/30 pr-1">
+                      <div className="border-e border-brand-border/30 pe-1">
                         <span className="text-brand-muted block">{isRtl ? 'الوصول' : 'CHECK-IN'}</span>
                         <span className="text-brand-text font-bold">—</span>
                       </div>
-                      <div className="border-r border-brand-border/30 pr-1">
+                      <div className="border-e border-brand-border/30 pe-1">
                         <span className="text-brand-muted block">{isRtl ? 'المغادرة' : 'CHECK-OUT'}</span>
                         <span className="text-brand-text font-bold">—</span>
                       </div>
-                      <div className="border-r border-brand-border/30 pr-1">
+                      <div className="border-e border-brand-border/30 pe-1">
                         <span className="text-brand-muted block">{isRtl ? 'النزلاء' : 'GUESTS'}</span>
                         <span className="text-brand-text font-bold">—</span>
                       </div>

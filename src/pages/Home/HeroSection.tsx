@@ -8,12 +8,13 @@ import { Badge } from '../../components/ui/Badge';
 import { AuroraGlow } from '../../components/ui/AuroraGlow';
 import { BrandLogo } from '../../components/ui/BrandLogo';
 import { CodeToWebsite } from '../../components/storytelling/CodeToWebsite';
-import { ArrowUpRight, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Sparkles, Download } from 'lucide-react';
+import { profile } from '../../data/profile';
 import gsap from 'gsap';
 
 export const HeroSection: React.FC = () => {
   const { t } = useTranslation();
-  const { currentLang, isRtl } = useLanguage();
+  const { currentLang } = useLanguage();
   const heroRef = useRef<HTMLElement>(null);
   const leftContentRef = useRef<HTMLDivElement>(null);
   const rightVisualRef = useRef<HTMLDivElement>(null);
@@ -141,7 +142,7 @@ export const HeroSection: React.FC = () => {
                 </h1>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-brand-emerald/40 bg-brand-surface/80 px-3 py-1 text-xs font-mono text-brand-emerald backdrop-blur-sm shadow-sm">
                   <span className="h-1.5 w-1.5 rounded-full bg-brand-emerald animate-pulse" />
-                  {isRtl ? 'Frontend & Backend' : 'Frontend & Backend'}
+                  MERN & WordPress
                 </span>
               </div>
 
@@ -160,16 +161,16 @@ export const HeroSection: React.FC = () => {
             {/* Specialized Capabilities Badges */}
             <div className="hero-stagger-item flex flex-wrap items-center gap-2 pt-1">
               <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
-                React & Next.js
-              </span>
-              <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
-                TypeScript & Redux
+                React & TypeScript
               </span>
               <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
                 Node.js & Express
               </span>
               <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
-                MongoDB & Socket.io
+                MongoDB
+              </span>
+              <span className="rounded-md border border-brand-border bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted">
+                WordPress & Elementor
               </span>
             </div>
 
@@ -198,6 +199,22 @@ export const HeroSection: React.FC = () => {
                   {t('hero.secondaryCta')}
                 </Button>
               </Link>
+
+              {/* Download CV */}
+              <a
+                href={profile.cvUrl}
+                download={profile.cvFileName}
+                className="w-full sm:w-auto"
+              >
+                <Button
+                  size="lg"
+                  variant="outline"
+                  className="w-full sm:w-auto border-brand-border/80 hover:border-brand-cyan/60 hover:text-brand-cyan"
+                  icon={<Download className="h-4 w-4" />}
+                >
+                  {currentLang === 'ar' ? 'تحميل السيرة الذاتية' : 'Download CV'}
+                </Button>
+              </a>
             </div>
           </div>
 

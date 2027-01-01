@@ -1,4 +1,5 @@
 import type { LocalizedString } from '../types';
+import cvPdf from '../assets/Aya_Ahmed_CV (10).pdf';
 
 export interface SkillGroup {
   id: 'backend' | 'frontend' | 'tools';
@@ -41,12 +42,12 @@ export const profile = {
     ar: 'آية أحمد',
   },
   title: {
-    en: 'MERN Stack Developer',
-    ar: 'مطورة MERN Stack',
+    en: 'Web Developer | MERN Stack & WordPress',
+    ar: 'مطورة ويب | MERN Stack وWordPress',
   },
   subtitle: {
-    en: 'Frontend & Backend Development',
-    ar: 'تطوير الواجهات الأمامية والـ Backend',
+    en: 'Frontend, Backend, Full-Stack & WordPress Development',
+    ar: 'تطوير Frontend وBackend وتطبيقات Full-Stack ومواقع WordPress',
   },
   location: {
     en: 'Luxor, Egypt',
@@ -55,9 +56,16 @@ export const profile = {
   email: 'Ayaahmed1062@gmail.com',
   phone: '01118050231',
   phoneHref: '+201118050231',
+  cvUrl: cvPdf,
+  cvFileName: 'Aya_Ahmed_CV.pdf',
+  links: {
+    linkedin: 'https://www.linkedin.com/in/ayaaahmed/',
+    mostaql: 'https://mostaql.com/u/aya_algndy',
+    khamsat: 'https://khamsat.com/user/aya_algndy',
+  },
   summary: {
-    en: 'I am a Junior MERN Stack Developer with hands-on experience in both frontend and backend development. I build full-stack web apps with React, Node.js, Express, and MongoDB, including RESTful APIs, JWT login and roles, and real-time chat with Socket.io.',
-    ar: 'أنا مطورة MERN Stack عندي خبرة عملية في تطوير الـ Frontend والـ Backend. أبني تطبيقات ويب كاملة باستخدام React وNode.js وExpress وMongoDB، بما يشمل واجهات RESTful APIs ونظام الدخول والصلاحيات بـ JWT والتواصل الفوري بـ Socket.io.',
+    en: 'I am a Web Developer working with MERN Stack (React, Next.js, Node.js, Express, and MongoDB) and WordPress (Elementor). I build frontend interfaces, backend APIs, full-stack web apps, and clear websites.',
+    ar: 'أنا مطورة ويب أعمل في تطوير تطبيقات MERN Stack (React وNext.js وNode.js وExpress وMongoDB) ومواقع WordPress باستخدام Elementor، ما بين تطوير الواجهات الأمامية، وبناء واجهات الـ Backend، وتنفيذ مواقع متكاملة.',
   },
   languages: [
     { name: { en: 'Arabic', ar: 'العربية' }, level: { en: 'Native', ar: 'اللغة الأم' } },
@@ -82,7 +90,7 @@ export const profile = {
     },
     {
       id: 'frontend',
-      label: { en: 'Frontend Development', ar: 'تطوير الواجهات الأمامية (Frontend)' },
+      label: { en: 'Frontend & WordPress', ar: 'الواجهات الأمامية وWordPress' },
       items: [
         'React.js',
         'Next.js',
@@ -91,6 +99,8 @@ export const profile = {
         'JavaScript (ES6)',
         'HTML5',
         'CSS3',
+        'WordPress',
+        'Elementor',
       ],
     },
     {

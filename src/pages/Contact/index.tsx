@@ -4,7 +4,7 @@ import { Badge } from '../../components/ui/Badge';
 import { Button } from '../../components/ui/Button';
 import { useLanguage } from '../../hooks/useLanguage';
 import { profile } from '../../data/profile';
-import { Send, Check, Copy, Mail, Phone, MapPin, Languages, Info } from 'lucide-react';
+import { Send, Check, Copy, Mail, Phone, MapPin, Languages, Info, Download, ExternalLink } from 'lucide-react';
 import { cn } from '../../lib/utils';
 
 export const ContactPage: React.FC = () => {
@@ -84,9 +84,9 @@ export const ContactPage: React.FC = () => {
             <h1 className="text-3xl sm:text-5xl font-extrabold text-brand-text leading-tight">
               {isRtl ? (
                 <>
-                  خلّينا نتكلم
+                  يسعدني تواصلك معي
                   <br />
-                  <span className="text-brand-cyan">عن مشروعك أو فرصتك.</span>
+                  <span className="text-brand-cyan">لمناقشة مشروعك أو فرصتك.</span>
                 </>
               ) : (
                 <>
@@ -99,8 +99,8 @@ export const ContactPage: React.FC = () => {
 
             <p className="text-base text-brand-muted leading-relaxed">
               {isRtl
-                ? 'سواء عندك مشروع تطبيق ويب أو موقع WordPress، أو بتدور على مطورة MERN Stack للانضمام لفريقك، تقدر تتواصل معايا مباشرة بالإيميل أو الموبايل.'
-                : "Whether you're planning a web application, a WordPress website, or hiring a Junior MERN Stack Developer, feel free to reach out directly by email or phone."}
+                ? 'سواء كنت تبحث عن تطوير تطبيق ويب باستخدام MERN Stack، أو بناء موقع WordPress، أو ترغب في مناقشة فرصة عمل، يمكنك التواصل معي مباشرة عبر البريد الإلكتروني أو الهاتف.'
+                : "Whether you're planning a MERN Stack web app, a WordPress website, or hiring a Web Developer, feel free to reach out directly by email or phone."}
             </p>
 
             {/* Real Verified Contact Cards */}
@@ -157,6 +157,50 @@ export const ContactPage: React.FC = () => {
                     .map((l) => `${l.name[currentLang]} (${l.level[currentLang]})`)
                     .join(' • ')}
                 </span>
+              </div>
+
+              {/* Professional Profiles & CV */}
+              <div className="pt-2 space-y-3">
+                <div className="flex flex-wrap gap-2.5">
+                  <a
+                    href={profile.links.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-lg border border-brand-border/60 bg-brand-surface/70 px-3.5 py-2 text-xs font-mono text-brand-text hover:border-brand-cyan/60 hover:text-brand-cyan transition-colors"
+                  >
+                    <span>LinkedIn</span>
+                    <ExternalLink className="h-3 w-3 opacity-60" />
+                  </a>
+
+                  <a
+                    href={profile.links.mostaql}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-lg border border-brand-border/60 bg-brand-surface/70 px-3.5 py-2 text-xs font-mono text-brand-text hover:border-brand-emerald/60 hover:text-brand-emerald transition-colors"
+                  >
+                    <span>{isRtl ? 'مستقل (Mostaql)' : 'Mostaql'}</span>
+                    <ExternalLink className="h-3 w-3 opacity-60" />
+                  </a>
+
+                  <a
+                    href={profile.links.khamsat}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-lg border border-brand-border/60 bg-brand-surface/70 px-3.5 py-2 text-xs font-mono text-brand-text hover:border-brand-emerald/60 hover:text-brand-emerald transition-colors"
+                  >
+                    <span>{isRtl ? 'خمسات (Khamsat)' : 'Khamsat'}</span>
+                    <ExternalLink className="h-3 w-3 opacity-60" />
+                  </a>
+                </div>
+
+                <a
+                  href={profile.cvUrl}
+                  download={profile.cvFileName}
+                  className="inline-flex items-center gap-2 rounded-xl border border-brand-cyan/40 bg-brand-cyan/10 px-4 py-2.5 text-xs font-mono font-semibold text-brand-cyan hover:bg-brand-cyan/20 transition-colors"
+                >
+                  <Download className="h-4 w-4" />
+                  <span>{isRtl ? 'تحميل السيرة الذاتية (CV)' : 'Download CV (PDF)'}</span>
+                </a>
               </div>
             </div>
           </div>
@@ -278,8 +322,8 @@ export const ContactPage: React.FC = () => {
                   </p>
                   <p className="text-brand-muted leading-relaxed">
                     {isRtl
-                      ? `لو لم يُفتح التطبيق تلقائياً، يمكنك نسخ بريدي وإرسال الرسالة مباشرة: `
-                      : `If your email app did not open automatically, you can email me directly at: `}
+                      ? 'إذا لم يُفتح التطبيق تلقائياً، يمكنك نسخ بريدي وإرسال الرسالة مباشرة: '
+                      : 'If your email app did not open automatically, you can email me directly at: '}
                     <a
                       href={`mailto:${profile.email}`}
                       dir="ltr"

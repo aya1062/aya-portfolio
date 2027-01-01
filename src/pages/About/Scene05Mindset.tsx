@@ -41,11 +41,11 @@ const principles = [
     titleEn: 'Understanding the Need',
     titleAr: 'فهم الاحتياج أولاً',
     taglineEn: 'Good software starts with solving the right problem.',
-    taglineAr: 'الكود الكويس يبدأ بفهم المشكلة الصح.',
+    taglineAr: 'البرمجة الجيدة تبدأ بفهم المشكلة الصحيحة.',
     descEn: 'Before writing code, I like to understand what the project needs to do, who will use it, and how each part fits together.',
-    descAr: 'قبل ما أكتب كود، يهمني أفهم المشروع محتاج إيه فعلاً، ومين هيستخدمه، وإزاي كل جزء بيخدم الثاني.',
+    descAr: 'قبل كتابة الكود، أحرص على فهم الهدف الحقيقي للمشروع، ومن سيستخدمه، وكيف يخدم كل جزء منه الآخر.',
     inPracticeEn: 'Turning clear requirements into simple APIs, data models, and screens.',
-    inPracticeAr: 'تحويل المتطلبات الواضحة إلى APIs بسيطة وهياكل بيانات وشاشات سهلة.',
+    inPracticeAr: 'تحويل المتطلبات الواضحة إلى APIs بسيطة وهياكل بيانات وشاشات منظمة.',
     color: 'cyan' as const,
   },
   {
@@ -54,10 +54,10 @@ const principles = [
     Icon: DetailsIcon,
     titleEn: 'Paying Attention to Details',
     titleAr: 'الاهتمام بالتفاصيل',
-    taglineEn: 'Small clear decisions make an app easier to use.',
-    taglineAr: 'التفاصيل الصغيرة الواضحة بتسهل استخدام الموقع.',
+    taglineEn: 'Small clear decisions make a website or app easier to use.',
+    taglineAr: 'التفاصيل الصغيرة المدروسة تجعل استخدام الموقع أو التطبيق أسهل.',
     descEn: 'From form validation and error messages to responsive screens and spacing, small details help make a web app comfortable and clear.',
-    descAr: 'من رسائل الخطأ والتحقق من البيانات لتناسق الشاشات على الموبايل، التفاصيل الصغيرة هي اللي بتخلي التطبيق مريح وواضح.',
+    descAr: 'من التحقق من البيانات ورسائل الخطأ إلى تناسق الشاشات على الجوال، التفاصيل الصغيرة هي ما يمنح المستخدم تجربة واضحة ومريحة.',
     inPracticeEn: 'Checking UI states, validation, and screen sizes while building.',
     inPracticeAr: 'مراجعة حالات الواجهة والتحقق من البيانات وأحجام الشاشات أثناء التنفيذ.',
     color: 'blue' as const,
@@ -69,11 +69,11 @@ const principles = [
     titleEn: 'Frontend and Backend Together',
     titleAr: 'ترابط الواجهة مع الـ Backend',
     taglineEn: 'A clean interface needs organized logic behind it.',
-    taglineAr: 'الواجهة الواضحة محتاجة منطق منظم وبيانات مرتبة وراءها.',
+    taglineAr: 'الواجهة الواضحة تحتاج إلى منطق منظم وبيانات مرتبة خلفها.',
     descEn: 'I care about both sides of the app: building responsive screens in React and keeping the APIs, auth, and database organized in Node.js and MongoDB.',
-    descAr: 'بهتم بالجزئين مع بعض: واجهات متجاوبة بـ React، وواجهات APIs وصلاحيات وقاعدة بيانات منظمة بـ Node.js وMongoDB.',
+    descAr: 'أهتم بالجانبين معاً: واجهات متجاوبة بـ React أو WordPress، وواجهات APIs وصلاحيات وقاعدة بيانات منظمة في الـ Backend.',
     inPracticeEn: 'Readable code structured in clear layers that are easy to update later.',
-    inPracticeAr: 'كود واضح ومقسم بطريقة تسهل تعديله وتطويره بعدين.',
+    inPracticeAr: 'كود واضح ومقسم بطريقة تسهل تعديله وتطويره مستقبلاً.',
     color: 'emerald' as const,
   },
 ];
@@ -194,9 +194,9 @@ export const Scene05Mindset: React.FC<Scene05Props> = ({ isRtl }) => {
           >
             {isRtl ? (
               <>
-                إيه اللي بحرص
+                ما الذي أحرص
                 <br />
-                <span className="text-brand-blue">أقدمه في كل مشروع؟</span>
+                <span className="text-brand-blue">على تقديمه في كل مشروع؟</span>
               </>
             ) : (
               <>

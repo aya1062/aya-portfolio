@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate, useParams, useLocation } from '
 import { Layout } from './components/layout/Layout';
 import { HomePage } from './pages/Home';
 import { AboutPage } from './pages/About';
-import { ServicesPage } from './pages/Services';
+import { MarketplaceServicesPage } from './pages/Services/MarketplaceServices';
 import { WordPressServicePage } from './pages/Services/WordPressService';
 import { CustomDevServicePage } from './pages/Services/CustomDevService';
 import { PortfolioPage } from './pages/Portfolio';
@@ -43,7 +43,7 @@ export const App: React.FC = () => {
         <Route path="/:lang" element={<LanguageRouteWrapper />}>
           <Route index element={<HomePage />} />
           <Route path="about" element={<AboutPage />} />
-          <Route path="services" element={<ServicesPage />} />
+          <Route path="services" element={<MarketplaceServicesPage />} />
           <Route path="services/wordpress" element={<WordPressServicePage />} />
           <Route path="services/custom-development" element={<CustomDevServicePage />} />
           <Route path="portfolio" element={<PortfolioPage />} />

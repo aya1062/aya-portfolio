@@ -34,10 +34,10 @@ export const Scene06Closing: React.FC<Scene06Props> = ({ isRtl, currentLang }) =
         <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-brand-text leading-tight mb-6">
           {isRtl ? (
             <>
-              عندك فكرة؟
+              هل لديك فكرة مشروع؟
               <br />
               <span className="bg-gradient-to-r from-brand-cyan via-brand-blue to-brand-emerald bg-clip-text text-transparent">
-                خلينا نحولها لحاجة حقيقية.
+                لنتعاون على تحويلها إلى واقع عملي.
               </span>
             </>
           ) : (
@@ -53,8 +53,8 @@ export const Scene06Closing: React.FC<Scene06Props> = ({ isRtl, currentLang }) =
 
         <p className="text-brand-muted text-base sm:text-lg leading-relaxed max-w-xl mx-auto mb-10">
           {isRtl
-            ? 'لو عندك فكرة موقع أو تطبيق ويب أو فرصة عمل مناسبة، ابعتلي تفاصيلها وخلينا نتكلم.'
-            : "If you have a web app idea or an opportunity in mind, send me a message and let's talk."}
+            ? 'إذا كانت لديك فكرة موقع WordPress أو تطبيق MERN Stack أو فرصة عمل مناسبة، يسعدني تواصلك معي لمناقشتها.'
+            : "If you have a MERN Stack app, a WordPress website, or an opportunity in mind, send me a message and let's talk."}
         </p>
 
         {/* CTAs */}

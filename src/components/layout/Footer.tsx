@@ -5,7 +5,7 @@ import { useLanguage } from '../../hooks/useLanguage';
 import { Container } from '../ui/Container';
 import { BrandLogo } from '../ui/BrandLogo';
 import { profile } from '../../data/profile';
-import { Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react';
+import { Mail, Phone, MapPin, Download, ExternalLink } from 'lucide-react';
 
 const currentYear = new Date().getFullYear();
 
@@ -31,8 +31,8 @@ export const Footer: React.FC = () => {
             </Link>
             <p className="max-w-md text-sm text-brand-muted leading-relaxed">
               {isRtl
-                ? `${profile.fullName.ar} — مطورة MERN Stack تعمل على تطوير الـ Frontend والـ Backend وتطبيقات الويب الكاملة.`
-                : `${profile.fullName.en} — MERN Stack Developer working on frontend interfaces, backend APIs, and full-stack web apps.`}
+                ? `${profile.fullName.ar} — مطورة ويب أعمل في تطوير تطبيقات MERN Stack (Frontend وBackend) وبناء مواقع WordPress.`
+                : `${profile.fullName.en} — Web Developer building MERN Stack applications (frontend and backend) and WordPress websites.`}
             </p>
             <div className="inline-flex items-center gap-2 rounded-full border border-brand-emerald/30 bg-brand-emerald/10 px-3 py-1 text-xs text-brand-emerald font-mono">
               <span className="h-2 w-2 rounded-full bg-brand-emerald animate-pulse" />
@@ -102,14 +102,44 @@ export const Footer: React.FC = () => {
                 <MapPin className="h-3.5 w-3.5 text-brand-blue shrink-0" />
                 <span>{profile.location[currentLang]}</span>
               </li>
-              <li className="pt-1">
-                <Link
-                  to={`/${currentLang}/services`}
-                  className="inline-flex items-center gap-1 text-xs font-mono text-brand-cyan hover:underline"
+              <li className="pt-2 flex flex-wrap gap-2">
+                <a
+                  href={profile.links.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-brand-border/60 bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted hover:border-brand-cyan/50 hover:text-brand-cyan transition-colors"
                 >
-                  <span>{isRtl ? 'عرض الخدمات' : 'Explore Services'}</span>
-                  <ArrowUpRight className="h-3 w-3" />
-                </Link>
+                  <span>LinkedIn</span>
+                  <ExternalLink className="h-3 w-3 opacity-70" />
+                </a>
+                <a
+                  href={profile.links.mostaql}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 rounded-md border border-brand-border/60 bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted hover:border-brand-emerald/50 hover:text-brand-emerald transition-colors"
+                >
+                  <span>{isRtl ? 'مستقل' : 'Mostaql'}</span>
+                  <ExternalLink className="h-3 w-3 opacity-70" />
+                </a>
+                <a
+                  href={profile.links.khamsat}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 rounded-md border border-brand-border/60 bg-brand-surface/70 px-2.5 py-1 text-xs font-mono text-brand-muted hover:border-brand-emerald/50 hover:text-brand-emerald transition-colors"
+                >
+                  <span>{isRtl ? 'خمسات' : 'Khamsat'}</span>
+                  <ExternalLink className="h-3 w-3 opacity-70" />
+                </a>
+              </li>
+              <li className="pt-1">
+                <a
+                  href={profile.cvUrl}
+                  download={profile.cvFileName}
+                  className="inline-flex items-center gap-1.5 text-xs font-mono text-brand-cyan hover:underline"
+                >
+                  <Download className="h-3.5 w-3.5" />
+                  <span>{isRtl ? 'تحميل السيرة الذاتية (CV)' : 'Download CV (PDF)'}</span>
+                </a>
               </li>
             </ul>
           </div>
@@ -121,7 +151,7 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-3">
             <span>{profile.location[currentLang]}</span>
             <span className="text-brand-border">|</span>
-            <span>MERN Stack Developer</span>
+            <span>MERN Stack & WordPress</span>
           </div>
         </div>
       </Container>

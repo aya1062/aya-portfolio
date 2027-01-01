@@ -367,7 +367,7 @@ export const CodeToWebsite: React.FC = () => {
                     {isRtl ? 'نقطة الانطلاق والتصور' : 'THE ORIGIN SPARK'}
                   </span>
                   <h4 className="text-xl sm:text-2xl font-bold tracking-tight text-brand-text">
-                    {isRtl ? 'كل مشروع بيبدأ بفكرة واضحة' : 'Every project starts with a clear idea.'}
+                    {isRtl ? 'كل مشروع يبدأ بفكرة واضحة' : 'Every project starts with a clear idea.'}
                   </h4>
                   <p className="text-xs sm:text-sm text-brand-muted leading-relaxed">
                     {isRtl

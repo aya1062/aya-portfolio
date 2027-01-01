@@ -107,31 +107,31 @@ export const Scene04HowIWork: React.FC<Scene04Props> = ({ isRtl }) => {
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-text leading-tight">
             {isRtl ? (
               <>
-                خطوات واضحة…
+                خطوات عملي المعتادة…
                 <br />
-                <span className="text-brand-blue">من الفكرة الأولى وحتى الإطلاق الناجح.</span>
+                <span className="text-brand-blue">من فهم الفكرة لتسليم الشغل.</span>
               </>
             ) : (
               <>
-                A structured path.
+                How I usually work.
                 <br />
-                <span className="text-brand-blue">From initial spark to confident launch.</span>
+                <span className="text-brand-blue">From understanding the idea to delivering code.</span>
               </>
             )}
           </h2>
           <p className="text-brand-muted text-base mt-3 leading-relaxed">
             {isRtl
-              ? 'الوضوح في التواصل أساس كل عمل ناجح. إليك الخطوات الخمس التي نتبعها معاً لتحويل متطلباتك إلى موقع حقيقي يعمل بثبات وسرعة.'
-              : 'Clear communication from start to finish. Here is how I collaborate with you to turn your requirements into a working website.'}
+              ? 'هذه هي الخطوات العملية التي أتبعها في مشاريعي لتبقى المتطلبات والتفاصيل واضحة من البداية حتى التسليم.'
+              : 'This is the simple process I follow on my projects to keep things clear from start to finish.'}
           </p>
         </div>
 
         {/* 5-Step Process Timeline */}
-        <div className="grid grid-cols-1 md:grid-cols-5 gap-4 relative">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 relative">
           
-          {/* Subtle connecting datum line (hidden on mobile) */}
+          {/* Subtle connecting datum line (desktop only) */}
           <div
-            className="hidden md:block absolute top-7 left-8 right-8 h-px bg-gradient-to-r from-brand-cyan/30 via-brand-blue/30 to-brand-emerald/30 -z-10"
+            className="hidden lg:block absolute top-7 left-8 right-8 h-px bg-gradient-to-r from-brand-cyan/30 via-brand-blue/30 to-brand-emerald/30 -z-10"
             aria-hidden="true"
           />
 
@@ -171,7 +171,7 @@ export const Scene04HowIWork: React.FC<Scene04Props> = ({ isRtl }) => {
                 {/* Deliverable Pill */}
                 <div className="pt-3 border-t border-brand-border/30">
                   <span className="block font-mono text-[9px] text-brand-muted uppercase mb-1">
-                    {isRtl ? 'المخرجات الملموسة:' : 'Deliverable:'}
+                    {isRtl ? 'الناتج:' : 'Output:'}
                   </span>
                   <span className={cn('block font-mono text-[10px] font-semibold leading-tight', c.num)}>
                     {isRtl ? step.deliverableAr : step.deliverableEn}

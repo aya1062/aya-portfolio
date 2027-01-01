@@ -156,10 +156,10 @@ export const Scene06NextChapter: React.FC<Scene06Props> = ({ isRtl }) => {
         >
           {isRtl ? (
             <>
-              وحكايتي
+              رحلتي
               <br />
               <span className="bg-gradient-to-r from-brand-cyan via-brand-blue to-brand-emerald bg-clip-text text-transparent">
-                لسه بتتكتب.
+                مستمرة في التطور.
               </span>
             </>
           ) : (
@@ -180,7 +180,7 @@ export const Scene06NextChapter: React.FC<Scene06Props> = ({ isRtl }) => {
           style={{ direction: isRtl ? 'rtl' : 'ltr' }}
         >
           {isRtl
-            ? 'تقدر تشوف المشاريع اللي اشتغلت عليها لحد دلوقتي، أو تبعتلي لو عندك فرصة أو فكرة حابب نتكلم فيها.'
+            ? 'يمكنك استعراض المشاريع التي عملت عليها حتى الآن، أو التواصل معي إذا كانت لديك فكرة أو فرصة عمل مناسبة.'
             : "You can check out the projects I've worked on so far, or send me a message if you want to talk."}
         </p>
 
