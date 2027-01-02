@@ -1,4 +1,7 @@
 import type { Project } from '../types';
+import lamarImage from '../assets/projects/Lamar-Park/lamar-full-page.jpg';
+import redGlobalImage from '../assets/projects/red-global/red-global-full-page.jpg';
+import marafeeImage from '../assets/projects/مرافي/marafee-full-page.jpg';
 
 export const projects: Project[] = [
   {
@@ -48,6 +51,7 @@ export const projects: Project[] = [
       },
     ],
     technologies: ['MongoDB', 'Express.js', 'React.js', 'TypeScript', 'Node.js', 'JWT', 'Cloudinary', 'Tailwind CSS'],
+    image: lamarImage,
     isFeatured: true,
     type: 'mern',
         links: {
@@ -243,6 +247,7 @@ export const projects: Project[] = [
       ar: 'شاركت في تطوير المنصة باستخدام WordPress وElementor بالتعاون مع مطور آخر، مع تقاسم مسؤوليات العمل على مختلف أجزاء الموقع دون تقسيم ثابت للأدوار.',
     },
     technologies: ['WordPress', 'Elementor'],
+    image: redGlobalImage,
     isFeatured: true,
     type: 'wordpress',
     links: {
@@ -289,6 +294,7 @@ export const projects: Project[] = [
       ar: 'تولّيت تطوير الموقع بالكامل بشكل فردي باستخدام WordPress وElementor، وكنت مسؤولة عن تنفيذه من البداية حتى الإطلاق.',
     },
     technologies: ['WordPress', 'Elementor'],
+    image: marafeeImage,
     isFeatured: true,
     type: 'wordpress',
     links: {

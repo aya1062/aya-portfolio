@@ -145,11 +145,11 @@ export const CaseStudyPage: React.FC = () => {
 
         {/* Optional Verified Image */}
         {project.image && (
-          <div className="mb-12 overflow-hidden rounded-2xl border border-brand-border/60">
+          <div className="group mb-12 aspect-video overflow-hidden rounded-2xl border border-brand-border/60">
             <img
               src={project.image}
               alt={project.title[currentLang]}
-              className="w-full h-auto object-cover"
+              className="h-full w-full object-cover object-top transition-[object-position] duration-300 ease-out group-hover:object-bottom group-hover:duration-[16000ms] group-hover:ease-linear"
             />
           </div>
         )}

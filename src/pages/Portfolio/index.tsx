@@ -147,11 +147,11 @@ export const PortfolioPage: React.FC = () => {
                 <div>
                   {/* Optional project image — rendered only when verified image exists */}
                   {project.image && (
-                    <div className="mb-5 overflow-hidden rounded-xl border border-brand-border/50">
+                    <div className="mb-5 aspect-video overflow-hidden rounded-xl border border-brand-border/50">
                       <img
                         src={project.image}
                         alt={project.title[currentLang]}
-                        className="w-full h-48 object-cover"
+                        className="h-full w-full object-cover object-top transition-[object-position] duration-300 ease-out group-hover:object-bottom group-hover:duration-[16000ms] group-hover:ease-linear"
                         loading="lazy"
                       />
                     </div>
